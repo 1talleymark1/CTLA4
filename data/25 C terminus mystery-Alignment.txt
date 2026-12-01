@@ -1,0 +1,1619 @@
+RID: GYCY0S0N016	
+Job Title:Protein Sequence				
+Program: BLASTP 
+Database: refseq_select_prot RefSeq Select proteins
+Query #1: unnamed protein product Query ID: lcl|Query_10293920 Length: 24
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+ATP-binding protein [Ammoniphilus soli]                           Ammoniphilus... NA              3158265    38.4   38.4  79%   0.097 56.00  249        WP_367760870.1   
+WD40/YVTN/BNR-like repeat-containing protein [Fulvivirga...       Fulvivirga l... NA              1819566    35.4   35.4  58%   1.1   61.90  970        WP_221412662.1   
+MULTISPECIES: class I SAM-dependent methyltransferase...          Mesorhizobium   NA              68287      32.5   32.5  42%   12    90.00  326        WP_224683415.1   
+sugar ABC transporter substrate-binding protein [Bacillus...      Bacillus shi... NA              1983719    32.5   32.5  54%   12    76.92  429        WP_226515032.1   
+sugar ABC transporter substrate-binding protein [Evansella...     Evansella ha... NA              2011013    32.5   32.5  54%   12    76.92  431        WP_096189445.1   
+MULTISPECIES: class I SAM-dependent methyltransferase...          Mesorhizobium   NA              68287      31.6   31.6  71%   23    64.71  304        WP_063171475.1   
+amidohydrolase family protein [Brumicola pallidula]               Brumicola pa... NA              56807      31.6   31.6  46%   24    72.73  1108       WP_006009757.1   
+GNAT family N-acetyltransferase [Kangiella koreensis]             Kangiella ko... NA              261964     31.2   31.2  79%   32    50.00  207        WP_015781057.1   
+antibiotic biosynthesis monooxygenase family protein...           Acaryochlori... NA              2929456    31.2   31.2  75%   32    61.11  212        WP_110986370.1   
+zinc metallochaperone GTPase ZigA [Marinobacter xestospongiae]    Marinobacter... NA              994319     31.2   31.2  33%   33    100.00 412        WP_248165673.1   
+ABC transporter substrate-binding protein [Nonomuraea rosea]      Nonomuraea r... NA              638574     31.2   31.2  46%   33    72.73  423        WP_345559657.1   
+glycogen debranching protein GlgX [Jatrophihabitans telluris]     Jatrophihabi... NA              2038343    31.2   31.2  50%   33    66.67  723        WP_249773804.1   
+putative porin [Leptospira ellisii]                               Leptospira e... NA              2023197    30.8   30.8  88%   46    57.14  369        WP_100746146.1   
+aspartate aminotransferase family protein [Streptomyces...        Streptomyces... NA              3231715    30.8   30.8  67%   46    57.14  422        WP_367318473.1   
+hypothetical protein [Flexilinea flocculi]                        Flexilinea f... NA              1678840    30.8   30.8  50%   46    66.67  450        WP_062283812.1   
+hypothetical protein [Rossellomorea aquimaris]                    Rossellomore... NA              189382     30.3   30.3  38%   61    88.89  106        WP_064093980.1   
+alpha/beta hydrolase [Anaerotardibacter muris]                    Anaerotardib... NA              2941505    30.3   30.3  33%   65    100.00 327        WP_251197318.1   
+long-chain fatty acid--CoA ligase [Gordonia shandongensis]        Gordonia sha... NA              376351     30.3   30.3  58%   65    71.43  549        WP_035719285.1   
+hypothetical protein [Mycoplasmopsis opalescens]                  Mycoplasmops... NA              114886     29.9   29.9  33%   89    100.00 182        WP_029906314.1   
+GNAT family N-acetyltransferase [Alteribacter salitolerans]       Alteribacter... NA              2912333    29.9   29.9  63%   90    66.67  255        WP_205166436.1   
+WD40/YVTN/BNR-like repeat-containing protein [Shivajiella indica] Shivajiella ... NA              872115     29.9   29.9  46%   92    50.00  1090       WP_380803901.1   
+DUF4389 domain-containing protein [Oceanospirillum sanctuarii]    Oceanospiril... NA              1434821    29.5   29.5  71%   121   55.00  104        WP_086480560.1   
+DUF4389 domain-containing protein [Marinicella algicola]          Marinicella ... NA              3023713    29.5   29.5  42%   123   75.00  125        WP_395373205.1   
+hypothetical protein [Virgibacillus necropolis]                   Virgibacillu... NA              163877     29.5   29.5  50%   123   69.23  133        WP_089533362.1   
+zinc metallochaperone GTPase ZigA [Leptospira mtsangambouensis]   Leptospira m... NA              2484912    29.5   29.5  58%   128   58.82  411        WP_135692896.1   
+[Fe-Fe] hydrogenase large subunit C-terminal domain-containing... Caldicellulo... NA              717609     29.5   29.5  88%   128   57.14  443        WP_013290556.1   
+[Fe-Fe] hydrogenase large subunit C-terminal domain-containing... Caldicellulo... NA              55205      29.5   29.5  88%   128   57.14  443        WP_013412025.1   
+ShlB/FhaC/HecB family hemolysin secretion/activation protein...   Comamonas te... NA              285        29.5   29.5  67%   129   61.11  608        WP_003080398.1   
+bifunctional DNA primase/polymerase [Bythopirellula goksoeyrii]   Bythopirellu... NA              1400387    29.5   29.5  50%   129   78.57  771        WP_148073706.1   
+transglycosylase SLT domain-containing protein [Xenorhabdus...    Xenorhabdus ... NA              3136256    29.5   29.5  50%   129   66.67  836        WP_340611899.1   
+TonB-dependent receptor [Flavobacterium cryoconiti]               Flavobacteri... NA              3398736    29.5   29.5  42%   129   80.00  953        WP_416834888.1   
+TonB-dependent receptor [Flavobacterium melibiosi]                Flavobacteri... NA              3398734    29.5   29.5  42%   129   80.00  953        WP_416852934.1   
+TonB-dependent receptor [Flavobacterium algoris]                  Flavobacteri... NA              3398733    29.5   29.5  42%   129   80.00  953        WP_416844921.1   
+TonB-dependent receptor [Flavobacterium zhoui]                    Flavobacteri... NA              3230414    29.5   29.5  42%   129   80.00  953        WP_379851753.1   
+TonB-dependent receptor [Flavobacterium kochi]                    Flavobacteri... NA              3401729    29.5   29.5  42%   129   80.00  953        WP_417955409.1   
+TonB-dependent receptor [Flavobacterium xylosi]                   Flavobacteri... NA              3230415    29.5   29.5  42%   130   80.00  971        WP_379854125.1   
+efflux RND transporter permease subunit [Cupriavidus pampae]      Cupriavidus ... NA              659251     29.5   29.5  63%   130   55.56  1076       WP_223990047.1   
+VPS10 domain-containing protein [Dokdonia ponticola]              Dokdonia pon... NA              2041041    29.5   29.5  46%   130   66.67  1079       WP_379978791.1   
+DUF4114 domain-containing protein [Oceanicella actignis]          Oceanicella ... NA              1189325    29.5   29.5  38%   130   88.89  1367       WP_072747097.1   
+hypothetical protein [Ancylobacter moscoviensis]                  Ancylobacter... NA              2597768    29.1   29.1  38%   172   88.89  121        WP_144342914.1   
+hypothetical protein [Starkeya nomas]                             Starkeya nomas  NA              2666134    29.1   29.1  38%   172   88.89  121        WP_159598047.1   
+MULTISPECIES: lipocalin-like domain-containing protein...         Pandoraea       NA              93217      29.1   29.1  63%   175   62.50  171        WP_023873503.1   
+hypothetical protein [Lacrimispora sphenoides]                    Lacrimispora... NA              29370      29.1   29.1  38%   177   69.23  220        WP_054789791.1   
+hypothetical protein [Aequitasia blattaphilus]                    Aequitasia b... NA              2949332    29.1   29.1  38%   178   69.23  238        WP_262066211.1   
+creatininase family protein [Devosia nitrariae]                   Devosia nitr... NA              2071872    29.1   29.1  50%   178   75.00  265        WP_284338249.1   
+class I SAM-dependent methyltransferase [Methylobacterium...      Methylobacte... NA              1141884    29.1   29.1  71%   179   64.71  281        WP_135414526.1   
+hypothetical protein [Methylobacterium indicum]                   Methylobacte... NA              1775910    29.1   29.1  38%   180   75.00  345        WP_053221168.1   
+dual-specificity RNA methyltransferase RlmN [Paenibacillus...     Paenibacillu... NA              2918901    29.1   29.1  58%   180   46.15  355        WP_314804760.1   
+dual-specificity RNA methyltransferase RlmN [Paenibacillus...     Paenibacillu... NA              1850517    29.1   29.1  58%   180   46.15  356        WP_068668729.1   
+UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase...      Gemmatimonas... NA              2732249    29.1   29.1  54%   180   78.57  384        WP_171224542.1   
+carboxylate--amine ligase [Parapedobacter deserti]                Parapedobact... NA              1912957    29.1   29.1  50%   180   58.82  414        WP_379020467.1   
+zinc metallochaperone GTPase ZigA [Franzmannia qiaohouensis]      Franzmannia ... NA              1329370    29.1   29.1  42%   180   80.00  416        WP_309716295.1   
+MULTISPECIES: MFS transporter [Streptomyces]                      Streptomyces    NA              1883       29.1   29.1  33%   180   100.00 429        WP_399146414.1   
+ABC transporter substrate-binding protein [Actinocorallia aurea]  Actinocorall... NA              65511      29.1   29.1  33%   180   100.00 433        WP_460307150.1   
+ABC transporter substrate-binding protein [Actinocorallia...      Actinocorall... NA              58109      29.1   29.1  33%   180   100.00 433        WP_123664630.1   
+sugar ABC transporter substrate-binding protein [Evansella...     Evansella ta... NA              2069301    29.1   29.1  54%   180   69.23  443        WP_217064747.1   
+S41 family peptidase [Aquimarina litoralis]                       Aquimarina l... NA              584605     29.1   29.1  46%   180   72.73  458        WP_343914519.1   
+MULTISPECIES: nitrate reductase subunit beta [Mycobacterium...    Mycobacteriu... NA              1073531    29.1   29.1  63%   181   73.33  536        WP_083038396.1   
+hypothetical protein [Streptomyces graminearus]                   Streptomyces... NA              284030     29.1   29.1  42%   181   80.00  567        WP_346076853.1   
+RecQ family ATP-dependent DNA helicase [Wenyingzhuangia...        Wenyingzhuan... NA              1790137    29.1   29.1  58%   181   64.29  633        WP_068827297.1   
+M56 family metallopeptidase [Desulfitobacterium metallireducens]  Desulfitobac... NA              142877     29.1   29.1  63%   181   73.33  634        WP_006715917.1   
+amino acid carrier protein [Christiangramia forsetii]             Christiangra... NA              411153     29.1   29.1  83%   182   52.38  702        WP_011710258.1   
+outer membrane protein assembly factor BamA [Aliarcobacter...     Aliarcobacte... NA              28198      29.1   29.1  58%   182   57.89  749        WP_121443285.1   
+outer membrane protein assembly factor BamA [Malaciobacter...     Malaciobacte... NA              603050     29.1   29.1  58%   182   57.89  750        WP_114841897.1   
+outer membrane protein assembly factor BamA [Aliarcobacter...     Aliarcobacte... NA              708186     29.1   29.1  58%   182   57.89  752        WP_115428267.1   
+outer membrane protein assembly factor BamA [Arcobacter cloacae]  Arcobacter c... NA              1054034    29.1   29.1  58%   182   57.89  752        WP_129013943.1   
+outer membrane protein assembly factor BamA [Aliarcobacter...     Aliarcobacte... NA              1355374    29.1   29.1  58%   182   57.89  752        WP_026807824.1   
+outer membrane protein assembly factor BamA [Aliarcobacter...     Aliarcobacte... NA              2011099    29.1   29.1  58%   182   57.89  752        WP_418185592.1   
+outer membrane protein assembly factor BamA [Malaciobacter...     Malaciobacte... NA              1080223    29.1   29.1  58%   182   57.89  756        WP_130233462.1   
+outer membrane protein assembly factor BamA [Arcobacter...        Arcobacter a... NA              1315211    29.1   29.1  58%   182   57.89  756        WP_129094224.1   
+outer membrane protein assembly factor BamA [Aliarcobacter...     Aliarcobacte... NA              1912878    29.1   29.1  58%   182   57.89  757        WP_522735187.1   
+outer membrane protein assembly factor BamA [Arcobacter...        Arcobacter v... NA              1054033    29.1   29.1  58%   182   57.89  758        WP_228201912.1   
+outer membrane protein assembly factor BamA [Arcobacter defluvii] Arcobacter d... NA              873191     29.1   29.1  58%   182   57.89  761        WP_228712397.1   
+WD40/YVTN/BNR-like repeat-containing protein [Marinicella...      Marinicella ... NA              2580566    29.1   29.1  42%   182   60.00  1088       WP_154224456.1   
+ring-infected erythrocyte surface antigen domain-containing...    Bacillus toy... NA              155322     29.1   29.1  50%   183   47.37  1557       WP_200204262.1   
+type I polyketide synthase [Yinghuangia seranimata]               Yinghuangia ... NA              408067     29.1   29.1  50%   183   75.00  2006       WP_281471524.1   
+DUF4389 domain-containing protein [Oceanospirillum linum]         Oceanospiril... NA              966        28.6   28.6  63%   239   61.11  104        WP_274378413.1   
+immunoglobulin-like domain-containing protein [Vitiosangium...    Vitiosangium... NA              1867796    28.6   28.6  42%   245   64.29  149        WP_501976266.1   
+hypothetical protein [Chryseobacterium oryzae]                    Chryseobacte... NA              2929799    28.6   28.6  46%   246   75.00  168        WP_243577573.1   
+hypothetical protein [Pseudodesulfovibrio sediminis]              Pseudodesulf... NA              2810563    28.6   28.6  58%   247   58.82  172        WP_229593530.1   
+QcrA and Rieske domain-containing protein [Humiphilus...          Humiphilus d... NA              3421940    28.6   28.6  46%   248   75.00  201        WP_497800223.1   
+S1C family serine protease [Siminovitchia jepli]                  Siminovitchi... NA              3142385    28.6   28.6  42%   251   69.23  269        WP_413066490.1   
+class I SAM-dependent methyltransferase [Natronobeatus...         Natronobeatu... NA              2963433    28.6   28.6  33%   251   87.50  277        WP_255192463.1   
+hypothetical protein [Natronosporangium hydrolyticum]             Natronospora... NA              2811111    28.6   28.6  50%   251   75.00  286        WP_239677023.1   
+CobW C-terminal domain-containing protein [Clavibacter rahimiani] Clavibacter ... NA              3395374    28.6   28.6  33%   252   87.50  357        WP_445443056.1   
+YqgU-like beta propeller domain-containing protein...             Sutcliffiell... NA              79883      28.6   28.6  96%   253   48.15  376        WP_088018855.1   
+Gfo/Idh/MocA family protein [Sedimentisphaera cyanobacteriorum]   Sedimentisph... NA              1940790    28.6   28.6  79%   253   57.89  386        WP_077541304.1   
+MULTISPECIES: hypothetical protein [Butyricimonas]                Butyricimonas   NA              574697     28.6   28.6  54%   253   66.67  421        WP_151411544.1   
+aspartate aminotransferase family protein [Streptomyces regalis]  Streptomyces... NA              68262      28.6   28.6  67%   253   52.38  422        WP_062704988.1   
+CDP-diacylglycerol--serine O-phosphatidyltransferase...           Aliikangiell... NA              3462278    28.6   28.6  50%   254   76.92  451        WP_454473283.1   
+MULTISPECIES: CDP-diacylglycerol--serine...                       Pantoea         NA              53335      28.6   28.6  50%   254   76.92  451        WP_096073682.1   
+MULTISPECIES: DUF1329 domain-containing protein...                Pseudomonada... NA              135621     28.6   28.6  50%   254   66.67  452        WP_080050867.1   
+arginine-ornithine antiporter [Pradoshia eiseniae]                Pradoshia ei... NA              2064768    28.6   28.6  63%   254   52.38  471        WP_104849489.1   
+methylation-associated defense system protein MAD7 family...      Planktothrix... NA              1678308    28.6   28.6  63%   254   66.67  520        WP_083622952.1   
+lysine--tRNA ligase [Treponema primitia]                          Treponema pr... NA              88058      28.6   28.6  88%   254   56.52  550        WP_015707479.1   
+RelA/SpoT family protein [Conexibacter woesei]                    Conexibacter... NA              191495     28.6   28.6  42%   255   80.00  714        WP_012934657.1   
+aconitate hydratase [Bacteroides stercoris]                       Bacteroides ... NA              46506      28.6   28.6  33%   255   87.50  747        WP_005657193.1   
+aconitate hydratase [Prevotella heparinolytica]                   Prevotella h... NA              28113      28.6   28.6  33%   255   87.50  747        WP_106069001.1   
+aconitate hydratase [Anaerorudis cellulosivorans]                 Anaerorudis ... NA              3397862    28.6   28.6  33%   255   87.50  749        WP_264404711.1   
+RelA/SpoT family protein [Conexibacter stalactiti]                Conexibacter... NA              1940611    28.6   28.6  42%   255   80.00  757        WP_318597500.1   
+
+
+Alignments:
+
+>ATP-binding protein [Ammoniphilus soli]
+Sequence ID: WP_367760870.1 Length: 249
+Range 1: 220 to 244
+
+Score:38.4 bits(83), Expect:0.097, 
+Method:, 
+Identities:14/25(56%), Positives:14/25(56%), Gaps:6/25(24%)
+
+Query  4    EKEKP------FPSWDGESANSFHL  22
+            EKEK       FPSWD ES N F L
+Sbjct  220  EKEKGTQFTICFPSWDDESDNGFNL  244
+
+
+
+
+>WD40/YVTN/BNR-like repeat-containing protein [Fulvivirga lutimaris]
+Sequence ID: WP_221412662.1 Length: 970
+Range 1: 700 to 720
+
+Score:35.4 bits(76), Expect:1.1, 
+Method:, 
+Identities:13/21(62%), Positives:13/21(61%), Gaps:7/21(33%)
+
+Query  3    KEKEK------PFPSWDG-ES  16
+            KEKEK      PFPSWD  ES
+Sbjct  700  KEKEKGISGNIPFPSWDALES  720
+
+
+
+
+>MULTISPECIES: class I SAM-dependent methyltransferase [Mesorhizobium]
+Sequence ID: WP_224683415.1 Length: 326
+Range 1: 267 to 276
+
+Score:32.5 bits(69), Expect:12, 
+Method:, 
+Identities:9/10(90%), Positives:9/10(90%), Gaps:0/10(0%)
+
+Query  6    EKPFPSWDGE  15
+            EKPF SWDGE
+Sbjct  267  EKPFRSWDGE  276
+
+
+
+
+>sugar ABC transporter substrate-binding protein [Bacillus shivajii]
+Sequence ID: WP_226515032.1 Length: 429
+Range 1: 305 to 317
+
+Score:32.5 bits(69), Expect:12, 
+Method:, 
+Identities:10/13(77%), Positives:10/13(76%), Gaps:0/13(0%)
+
+Query  8    PFPSWDGESANSF  20
+            P PSWDGE  NSF
+Sbjct  305  PLPSWDGEPLNSF  317
+
+
+
+
+>sugar ABC transporter substrate-binding protein [Evansella halocellulosilytica]
+Sequence ID: WP_096189445.1 Length: 431
+Range 1: 307 to 319
+
+Score:32.5 bits(69), Expect:12, 
+Method:, 
+Identities:10/13(77%), Positives:10/13(76%), Gaps:0/13(0%)
+
+Query  8    PFPSWDGESANSF  20
+            P PSWDGE  NSF
+Sbjct  307  PLPSWDGEPLNSF  319
+
+
+
+
+>MULTISPECIES: class I SAM-dependent methyltransferase [Mesorhizobium]
+Sequence ID: WP_063171475.1 Length: 304
+Range 1: 289 to 302
+
+Score:31.6 bits(67), Expect:23, 
+Method:, 
+Identities:11/17(65%), Positives:11/17(64%), Gaps:3/17(17%)
+
+Query  6    EKPFPSWDGESANSFHL  22
+            EKPF SWDG   N F L
+Sbjct  289  EKPFRSWDG---NAFLL  302
+
+
+
+
+>amidohydrolase family protein [Brumicola pallidula]
+Sequence ID: WP_006009757.1 Length: 1108
+Range 1: 31 to 41
+
+Score:31.6 bits(67), Expect:24, 
+Method:, 
+Identities:8/11(73%), Positives:9/11(81%), Gaps:0/11(0%)
+
+Query  3   KEKEKPFPSWD  13
+           KEK+KPF  WD
+Sbjct  31  KEKDKPFATWD  41
+
+
+
+
+>GNAT family N-acetyltransferase [Kangiella koreensis]
+Sequence ID: WP_015781057.1 Length: 207
+Range 1: 12 to 39
+
+Score:31.2 bits(66), Expect:32, 
+Method:, 
+Identities:14/28(50%), Positives:14/28(50%), Gaps:9/28(32%)
+
+Query  6   EKPFPS----W-----DGESANSFHLKK  24
+           EKPF S    W     DG  AN F LKK
+Sbjct  12  EKPFKSYLNEWLYEYTDGKTANTFKLKK  39
+
+
+
+
+>antibiotic biosynthesis monooxygenase family protein [Acaryochloris thomasi]
+Sequence ID: WP_110986370.1 Length: 212
+Range 1: 187 to 202
+
+Score:31.2 bits(66), Expect:32, 
+Method:, 
+Identities:11/18(61%), Positives:12/18(66%), Gaps:2/18(11%)
+
+Query  5    KEKPFPSWDGESANSFHL  22
+            KEKP+  WDG   N FHL
+Sbjct  187  KEKPY--WDGLAENEFHL  202
+
+
+
+
+>zinc metallochaperone GTPase ZigA [Marinobacter xestospongiae]
+Sequence ID: WP_248165673.1 Length: 412
+Range 1: 405 to 412
+
+Score:31.2 bits(66), Expect:33, 
+Method:, 
+Identities:8/8(100%), Positives:8/8(100%), Gaps:0/8(0%)
+
+Query  8    PFPSWDGE  15
+            PFPSWDGE
+Sbjct  405  PFPSWDGE  412
+
+
+
+
+>ABC transporter substrate-binding protein [Nonomuraea rosea]
+Sequence ID: WP_345559657.1 Length: 423
+Range 1: 284 to 294
+
+Score:31.2 bits(66), Expect:33, 
+Method:, 
+Identities:8/11(73%), Positives:9/11(81%), Gaps:0/11(0%)
+
+Query  8    PFPSWDGESAN  18
+            P+PSWDGE  N
+Sbjct  284  PYPSWDGETTN  294
+
+
+
+
+>glycogen debranching protein GlgX [Jatrophihabitans telluris]
+Sequence ID: WP_249773804.1 Length: 723
+Range 1: 28 to 42
+
+Score:31.2 bits(66), Expect:33, 
+Method:, 
+Identities:10/15(67%), Positives:10/15(66%), Gaps:3/15(20%)
+
+Query  7   KPFP---SWDGESAN  18
+           KPFP   SWDGE  N
+Sbjct  28  KPFPLGASWDGEGTN  42
+
+
+
+
+>putative porin [Leptospira ellisii]
+Sequence ID: WP_100746146.1 Length: 369
+Range 1: 43 to 57
+
+Score:30.8 bits(65), Expect:46, 
+Method:, 
+Identities:12/21(57%), Positives:13/21(61%), Gaps:6/21(28%)
+
+Query  4   EKEKPFPSWDGESANSFHLKK  24
+           EKEKPF     E  +SF LKK
+Sbjct  43  EKEKPF-----EESDSF-LKK  57
+
+
+
+
+>aspartate aminotransferase family protein [Streptomyces secundicynarae]
+Sequence ID: WP_367318473.1 Length: 422
+Range 1: 158 to 178
+
+Score:30.8 bits(65), Expect:46, 
+Method:, 
+Identities:12/21(57%), Positives:12/21(57%), Gaps:5/21(23%)
+
+Query  8    PFPS-----WDGESANSFHLK  23
+            PFPS     WD ESA  F LK
+Sbjct  158  PFPSAYRYGWDEESATRFALK  178
+
+
+
+
+>hypothetical protein [Flexilinea flocculi]
+Sequence ID: WP_062283812.1 Length: 450
+Range 1: 231 to 242
+
+Score:30.8 bits(65), Expect:46, 
+Method:, 
+Identities:8/12(67%), Positives:9/12(75%), Gaps:0/12(0%)
+
+Query  4    EKEKPFPSWDGE  15
+            E EK FP WDG+
+Sbjct  231  EREKTFPAWDGD  242
+
+
+
+
+>hypothetical protein [Rossellomorea aquimaris]
+Sequence ID: WP_064093980.1 Length: 106
+Range 1: 79 to 87
+
+Score:30.3 bits(64), Expect:61, 
+Method:, 
+Identities:8/9(89%), Positives:8/9(88%), Gaps:0/9(0%)
+
+Query  12  WDGESANSF  20
+           WDGE ANSF
+Sbjct  79  WDGEAANSF  87
+
+
+
+
+>alpha/beta hydrolase [Anaerotardibacter muris]
+Sequence ID: WP_251197318.1 Length: 327
+Range 1: 22 to 29
+
+Score:30.3 bits(64), Expect:65, 
+Method:, 
+Identities:8/8(100%), Positives:8/8(100%), Gaps:0/8(0%)
+
+Query  9   FPSWDGES  16
+           FPSWDGES
+Sbjct  22  FPSWDGES  29
+
+
+
+
+>long-chain fatty acid--CoA ligase [Gordonia shandongensis]
+Sequence ID: WP_035719285.1 Length: 549
+Range 1: 373 to 383
+
+Score:30.3 bits(64), Expect:65, 
+Method:, 
+Identities:10/14(71%), Positives:10/14(71%), Gaps:3/14(21%)
+
+Query  4    EKEKPFPSWDGESA  17
+            EKE P   WDGESA
+Sbjct  373  EKEMP---WDGESA  383
+
+
+
+
+>hypothetical protein [Mycoplasmopsis opalescens]
+Sequence ID: WP_029906314.1 Length: 182
+Range 1: 23 to 30
+
+Score:29.9 bits(63), Expect:89, 
+Method:, 
+Identities:8/8(100%), Positives:8/8(100%), Gaps:0/8(0%)
+
+Query  1   CNKEKEKP  8
+           CNKEKEKP
+Sbjct  23  CNKEKEKP  30
+
+
+
+
+>GNAT family N-acetyltransferase [Alteribacter salitolerans]
+Sequence ID: WP_205166436.1 Length: 255
+Range 1: 220 to 233
+
+Score:29.9 bits(63), Expect:90, 
+Method:, 
+Identities:10/15(67%), Positives:11/15(73%), Gaps:1/15(6%)
+
+Query  5    KEKPFPSWDGESANS  19
+            KEK +PSWDG  A S
+Sbjct  220  KEK-YPSWDGANAES  233
+
+
+
+
+>WD40/YVTN/BNR-like repeat-containing protein [Shivajiella indica]
+Sequence ID: WP_380803901.1 Length: 1090
+Range 1: 811 to 830
+
+Score:29.9 bits(63), Expect:92, 
+Method:, 
+Identities:10/20(50%), Positives:10/20(50%), Gaps:9/20(45%)
+
+Query  3    KEKEK---------PFPSWD  13
+            KEKEK         PFP WD
+Sbjct  811  KEKEKKLNEQKASIPFPGWD  830
+
+
+
+
+>DUF4389 domain-containing protein [Oceanospirillum sanctuarii]
+Sequence ID: WP_086480560.1 Length: 104
+Range 1: 76 to 94
+
+Score:29.5 bits(62), Expect:121, 
+Method:, 
+Identities:11/20(55%), Positives:13/20(65%), Gaps:4/20(20%)
+
+Query  2   NKEKEKPFP--SW-DGESAN  18
+           N E EKPFP   W +GE A+
+Sbjct  76  NRE-EKPFPFTAWPEGEAAD  94
+
+
+
+
+>DUF4389 domain-containing protein [Marinicella algicola]
+Sequence ID: WP_395373205.1 Length: 125
+Range 1: 101 to 112
+
+Score:29.5 bits(62), Expect:123, 
+Method:, 
+Identities:9/12(75%), Positives:9/12(75%), Gaps:2/12(16%)
+
+Query  6    EKPFP--SWDGE  15
+            EKPFP  SWD E
+Sbjct  101  EKPFPFQSWDSE  112
+
+
+
+
+>hypothetical protein [Virgibacillus necropolis]
+Sequence ID: WP_089533362.1 Length: 133
+Range 1: 39 to 51
+
+Score:29.5 bits(62), Expect:123, 
+Method:, 
+Identities:9/13(69%), Positives:10/13(76%), Gaps:1/13(7%)
+
+Query  2   NKEKEKPF-PSWD  13
+           NK K+KPF P WD
+Sbjct  39  NKAKQKPFRPGWD  51
+
+
+
+
+>zinc metallochaperone GTPase ZigA [Leptospira mtsangambouensis]
+Sequence ID: WP_135692896.1 Length: 411
+Range 1: 388 to 404
+
+Score:29.5 bits(62), Expect:128, 
+Method:, 
+Identities:10/17(59%), Positives:10/17(58%), Gaps:3/17(17%)
+
+Query  6    EKPFPSWDG---ESANS  19
+            E PFP WD    ES NS
+Sbjct  388  EDPFPNWDAMIEESENS  404
+
+
+
+
+>[Fe-Fe] hydrogenase large subunit C-terminal domain-containing protein [Caldicellulosiruptor obsidiansis]
+Sequence ID: WP_013290556.1 Length: 443
+Range 1: 323 to 343
+
+Score:29.5 bits(62), Expect:128, 
+Method:, 
+Identities:12/21(57%), Positives:13/21(61%), Gaps:0/21(0%)
+
+Query  3    KEKEKPFPSWDGESANSFHLK  23
+            K+KE  F SW  E  NSF LK
+Sbjct  323  KDKEESFSSWTEEIINSFSLK  343
+
+
+
+
+>[Fe-Fe] hydrogenase large subunit C-terminal domain-containing protein [Caldicellulosiruptor owensensis]
+Sequence ID: WP_013412025.1 Length: 443
+Range 1: 323 to 343
+
+Score:29.5 bits(62), Expect:128, 
+Method:, 
+Identities:12/21(57%), Positives:13/21(61%), Gaps:0/21(0%)
+
+Query  3    KEKEKPFPSWDGESANSFHLK  23
+            K+KE  F SW  E  NSF LK
+Sbjct  323  KDKEESFSSWTEEIINSFSLK  343
+
+
+
+
+>ShlB/FhaC/HecB family hemolysin secretion/activation protein [Comamonas testosteroni]
+Sequence ID: WP_003080398.1 Length: 608
+Range 1: 533 to 550
+
+Score:29.5 bits(62), Expect:129, 
+Method:, 
+Identities:11/18(61%), Positives:12/18(66%), Gaps:2/18(11%)
+
+Query  7    KPFPSWDGES--ANSFHL  22
+            KP   WDG S  ANS+HL
+Sbjct  533  KPWQGWDGGSGMANSYHL  550
+
+
+
+
+>bifunctional DNA primase/polymerase [Bythopirellula goksoeyrii]
+Sequence ID: WP_148073706.1 Length: 771
+Range 1: 259 to 272
+
+Score:29.5 bits(62), Expect:129, 
+Method:, 
+Identities:11/14(79%), Positives:11/14(78%), Gaps:2/14(14%)
+
+Query  4    EKEKPFP-SW-DGE  15
+            E EKPFP SW DGE
+Sbjct  259  EAEKPFPRSWSDGE  272
+
+
+
+
+>transglycosylase SLT domain-containing protein [Xenorhabdus bharatensis]
+Sequence ID: WP_340611899.1 Length: 836
+Range 1: 512 to 526
+
+Score:29.5 bits(62), Expect:129, 
+Method:, 
+Identities:10/15(67%), Positives:10/15(66%), Gaps:3/15(20%)
+
+Query  3    KEKEK---PFPSWDG  14
+            KEKEK   PF  WDG
+Sbjct  512  KEKEKDAEPFLTWDG  526
+
+
+
+
+>TonB-dependent receptor [Flavobacterium cryoconiti]
+Sequence ID: WP_416834888.1 Length: 953
+Range 1: 580 to 589
+
+Score:29.5 bits(62), Expect:129, 
+Method:, 
+Identities:8/10(80%), Positives:9/10(90%), Gaps:0/10(0%)
+
+Query  11   SWDGESANSF  20
+            SWDGE A+SF
+Sbjct  580  SWDGEGADSF  589
+
+
+
+
+>TonB-dependent receptor [Flavobacterium melibiosi]
+Sequence ID: WP_416852934.1 Length: 953
+Range 1: 580 to 589
+
+Score:29.5 bits(62), Expect:129, 
+Method:, 
+Identities:8/10(80%), Positives:9/10(90%), Gaps:0/10(0%)
+
+Query  11   SWDGESANSF  20
+            SWDGE A+SF
+Sbjct  580  SWDGEGADSF  589
+
+
+
+
+>TonB-dependent receptor [Flavobacterium algoris]
+Sequence ID: WP_416844921.1 Length: 953
+Range 1: 580 to 589
+
+Score:29.5 bits(62), Expect:129, 
+Method:, 
+Identities:8/10(80%), Positives:9/10(90%), Gaps:0/10(0%)
+
+Query  11   SWDGESANSF  20
+            SWDGE A+SF
+Sbjct  580  SWDGEGADSF  589
+
+
+
+
+>TonB-dependent receptor [Flavobacterium zhoui]
+Sequence ID: WP_379851753.1 Length: 953
+Range 1: 580 to 589
+
+Score:29.5 bits(62), Expect:129, 
+Method:, 
+Identities:8/10(80%), Positives:9/10(90%), Gaps:0/10(0%)
+
+Query  11   SWDGESANSF  20
+            SWDGE A+SF
+Sbjct  580  SWDGEGADSF  589
+
+
+
+
+>TonB-dependent receptor [Flavobacterium kochi]
+Sequence ID: WP_417955409.1 Length: 953
+Range 1: 580 to 589
+
+Score:29.5 bits(62), Expect:129, 
+Method:, 
+Identities:8/10(80%), Positives:9/10(90%), Gaps:0/10(0%)
+
+Query  11   SWDGESANSF  20
+            SWDGE A+SF
+Sbjct  580  SWDGEGADSF  589
+
+
+
+
+>TonB-dependent receptor [Flavobacterium xylosi]
+Sequence ID: WP_379854125.1 Length: 971
+Range 1: 598 to 607
+
+Score:29.5 bits(62), Expect:130, 
+Method:, 
+Identities:8/10(80%), Positives:9/10(90%), Gaps:0/10(0%)
+
+Query  11   SWDGESANSF  20
+            SWDGE A+SF
+Sbjct  598  SWDGEGADSF  607
+
+
+
+
+>efflux RND transporter permease subunit [Cupriavidus pampae]
+Sequence ID: WP_223990047.1 Length: 1076
+Range 1: 867 to 884
+
+Score:29.5 bits(62), Expect:130, 
+Method:, 
+Identities:10/18(56%), Positives:11/18(61%), Gaps:3/18(16%)
+
+Query  3    KEKEKP---FPSWDGESA  17
+            KE E P   FPSW G+ A
+Sbjct  867  KEMEMPNSIFPSWGGDAA  884
+
+
+
+
+>VPS10 domain-containing protein [Dokdonia ponticola]
+Sequence ID: WP_379978791.1 Length: 1079
+Range 1: 802 to 816
+
+Score:29.5 bits(62), Expect:130, 
+Method:, 
+Identities:10/15(67%), Positives:10/15(66%), Gaps:4/15(26%)
+
+Query  3    KEKEKP----FPSWD  13
+            KEKEK     FPSWD
+Sbjct  802  KEKEKKGDVKFPSWD  816
+
+
+
+
+>DUF4114 domain-containing protein [Oceanicella actignis]
+Sequence ID: WP_072747097.1 Length: 1367
+Range 1: 671 to 679
+
+Score:29.5 bits(62), Expect:130, 
+Method:, 
+Identities:8/9(89%), Positives:8/9(88%), Gaps:0/9(0%)
+
+Query  9    FPSWDGESA  17
+            FP WDGESA
+Sbjct  671  FPGWDGESA  679
+
+
+
+
+>hypothetical protein [Ancylobacter moscoviensis]
+Sequence ID: WP_144342914.1 Length: 121
+Range 1: 64 to 72
+
+Score:29.1 bits(61), Expect:172, 
+Method:, 
+Identities:8/9(89%), Positives:9/9(100%), Gaps:0/9(0%)
+
+Query  3   KEKEKPFPS  11
+           KEKEKP+PS
+Sbjct  64  KEKEKPYPS  72
+
+
+
+
+>hypothetical protein [Starkeya nomas]
+Sequence ID: WP_159598047.1 Length: 121
+Range 1: 64 to 72
+
+Score:29.1 bits(61), Expect:172, 
+Method:, 
+Identities:8/9(89%), Positives:9/9(100%), Gaps:0/9(0%)
+
+Query  3   KEKEKPFPS  11
+           KEKEKP+PS
+Sbjct  64  KEKEKPYPS  72
+
+
+
+
+>MULTISPECIES: lipocalin-like domain-containing protein [Pandoraea]
+Sequence ID: WP_023873503.1 Length: 171
+Range 1: 131 to 146
+
+Score:29.1 bits(61), Expect:175, 
+Method:, 
+Identities:10/16(63%), Positives:11/16(68%), Gaps:1/16(6%)
+
+Query  9    FPSWDGESAN-SFHLK  23
+            FP W+GES   SF LK
+Sbjct  131  FPNWEGESQKRSFELK  146
+
+
+
+
+>hypothetical protein [Lacrimispora sphenoides]
+Sequence ID: WP_054789791.1 Length: 220
+Range 1: 93 to 105
+
+Score:29.1 bits(61), Expect:177, 
+Method:, 
+Identities:9/13(69%), Positives:9/13(69%), Gaps:4/13(30%)
+
+Query  5    KEK----PFPSWD  13
+            KEK    PFPSWD
+Sbjct  93   KEKDETAPFPSWD  105
+
+
+
+
+>hypothetical protein [Aequitasia blattaphilus]
+Sequence ID: WP_262066211.1 Length: 238
+Range 1: 183 to 195
+
+Score:29.1 bits(61), Expect:178, 
+Method:, 
+Identities:9/13(69%), Positives:9/13(69%), Gaps:4/13(30%)
+
+Query  4    EKEKPFP----SW  12
+            EKEKPFP    SW
+Sbjct  183  EKEKPFPQKRVSW  195
+
+
+
+
+>creatininase family protein [Devosia nitrariae]
+Sequence ID: WP_284338249.1 Length: 265
+Range 1: 196 to 204
+
+Score:29.1 bits(61), Expect:178, 
+Method:, 
+Identities:9/12(75%), Positives:9/12(75%), Gaps:3/12(25%)
+
+Query  12   WDGESANSFHLK  23
+            WDGE   SFHLK
+Sbjct  196  WDGE---SFHLK  204
+
+
+
+
+>class I SAM-dependent methyltransferase [Methylobacterium nonmethylotrophicum]
+Sequence ID: WP_135414526.1 Length: 281
+Range 1: 264 to 277
+
+Score:29.1 bits(61), Expect:179, 
+Method:, 
+Identities:11/17(65%), Positives:11/17(64%), Gaps:3/17(17%)
+
+Query  6    EKPFPSWDGESANSFHL  22
+            EKPF  WD   A SFHL
+Sbjct  264  EKPFAIWD---AVSFHL  277
+
+
+
+
+>hypothetical protein [Methylobacterium indicum]
+Sequence ID: WP_053221168.1 Length: 345
+Range 1: 149 to 160
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:9/12(75%), Positives:9/12(75%), Gaps:3/12(25%)
+
+Query  7    KPFPSW---DGE  15
+            KPFPSW   DGE
+Sbjct  149  KPFPSWLLADGE  160
+
+
+
+
+>dual-specificity RNA methyltransferase RlmN [Paenibacillus roseipurpureus]
+Sequence ID: WP_314804760.1 Length: 355
+Range 1: 7 to 32
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:12/26(46%), Positives:13/26(50%), Gaps:12/26(46%)
+
+Query  4   EKEKPF---------PSW---DGESA  17
+           EKEKPF          SW   +GESA
+Sbjct  7   EKEKPFVYDLNWDEWQSWVKENGESA  32
+
+
+
+
+>dual-specificity RNA methyltransferase RlmN [Paenibacillus oryzisoli]
+Sequence ID: WP_068668729.1 Length: 356
+Range 1: 7 to 32
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:12/26(46%), Positives:13/26(50%), Gaps:12/26(46%)
+
+Query  4   EKEKPF---------PSW---DGESA  17
+           EKEKPF          SW   +GESA
+Sbjct  7   EKEKPFVYDLNWDEWQSWVKDNGESA  32
+
+
+
+
+>UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase [Gemmatimonas groenlandica]
+Sequence ID: WP_171224542.1 Length: 384
+Range 1: 356 to 369
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:11/14(79%), Positives:11/14(78%), Gaps:1/14(7%)
+
+Query  7    KPFPSWDGES-ANS  19
+            KPF S DGES ANS
+Sbjct  356  KPFSSSDGESRANS  369
+
+
+
+
+>carboxylate--amine ligase [Parapedobacter deserti]
+Sequence ID: WP_379020467.1 Length: 414
+Range 1: 74 to 90
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:10/17(59%), Positives:10/17(58%), Gaps:5/17(29%)
+
+Query  1   CNKEKEKP--FPS---W  12
+           C KEKEKP  FP    W
+Sbjct  74  CKKEKEKPVLFPTNDIW  90
+
+
+
+
+>zinc metallochaperone GTPase ZigA [Franzmannia qiaohouensis]
+Sequence ID: WP_309716295.1 Length: 416
+Range 1: 405 to 414
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:8/10(80%), Positives:9/10(90%), Gaps:0/10(0%)
+
+Query  8    PFPSWDGESA  17
+            PFPSWD +SA
+Sbjct  405  PFPSWDEQSA  414
+
+
+
+
+>MULTISPECIES: MFS transporter [Streptomyces]
+Sequence ID: WP_399146414.1 Length: 429
+Range 1: 185 to 192
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:8/8(100%), Positives:8/8(100%), Gaps:0/8(0%)
+
+Query  10   PSWDGESA  17
+            PSWDGESA
+Sbjct  185  PSWDGESA  192
+
+
+
+
+>ABC transporter substrate-binding protein [Actinocorallia aurea]
+Sequence ID: WP_460307150.1 Length: 433
+Range 1: 289 to 296
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:8/8(100%), Positives:8/8(100%), Gaps:0/8(0%)
+
+Query  10   PSWDGESA  17
+            PSWDGESA
+Sbjct  289  PSWDGESA  296
+
+
+
+
+>ABC transporter substrate-binding protein [Actinocorallia herbida]
+Sequence ID: WP_123664630.1 Length: 433
+Range 1: 289 to 296
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:8/8(100%), Positives:8/8(100%), Gaps:0/8(0%)
+
+Query  10   PSWDGESA  17
+            PSWDGESA
+Sbjct  289  PSWDGESA  296
+
+
+
+
+>sugar ABC transporter substrate-binding protein [Evansella tamaricis]
+Sequence ID: WP_217064747.1 Length: 443
+Range 1: 319 to 331
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:9/13(69%), Positives:9/13(69%), Gaps:0/13(0%)
+
+Query  8    PFPSWDGESANSF  20
+            P P WDG S NSF
+Sbjct  319  PLPTWDGNSLNSF  331
+
+
+
+
+>S41 family peptidase [Aquimarina litoralis]
+Sequence ID: WP_343914519.1 Length: 458
+Range 1: 259 to 269
+
+Score:29.1 bits(61), Expect:180, 
+Method:, 
+Identities:8/11(73%), Positives:9/11(81%), Gaps:0/11(0%)
+
+Query  10   PSWDGESANSF  20
+            PSW+ ESA SF
+Sbjct  259  PSWEDESASSF  269
+
+
+
+
+>MULTISPECIES: nitrate reductase subunit beta [Mycobacterium (subgen. Mycolicibacter)]
+Sequence ID: WP_083038396.1 Length: 536
+Range 1: 488 to 502
+
+Score:29.1 bits(61), Expect:181, 
+Method:, 
+Identities:11/15(73%), Positives:11/15(73%), Gaps:0/15(0%)
+
+Query  8    PFPSWDGESANSFHL  22
+            PF S DGES  SFHL
+Sbjct  488  PFVSADGESGSSFHL  502
+
+
+
+
+>hypothetical protein [Streptomyces graminearus]
+Sequence ID: WP_346076853.1 Length: 567
+Range 1: 101 to 110
+
+Score:29.1 bits(61), Expect:181, 
+Method:, 
+Identities:8/10(80%), Positives:8/10(80%), Gaps:0/10(0%)
+
+Query  12   WDGESANSFH  21
+            W GE ANSFH
+Sbjct  101  WHGEAANSFH  110
+
+
+
+
+>RecQ family ATP-dependent DNA helicase [Wenyingzhuangia fucanilytica]
+Sequence ID: WP_068827297.1 Length: 633
+Range 1: 267 to 280
+
+Score:29.1 bits(61), Expect:181, 
+Method:, 
+Identities:9/14(64%), Positives:10/14(71%), Gaps:0/14(0%)
+
+Query  2    NKEKEKPFPSWDGE  15
+            NKEKEK F  W+ E
+Sbjct  267  NKEKEKNFHAWNTE  280
+
+
+
+
+>M56 family metallopeptidase [Desulfitobacterium metallireducens]
+Sequence ID: WP_006715917.1 Length: 634
+Range 1: 569 to 580
+
+Score:29.1 bits(61), Expect:181, 
+Method:, 
+Identities:11/15(73%), Positives:11/15(73%), Gaps:3/15(20%)
+
+Query  5    KEKPFPSWDGESANS  19
+            K KPFP   GESANS
+Sbjct  569  KVKPFP---GESANS  580
+
+
+
+
+>amino acid carrier protein [Christiangramia forsetii]
+Sequence ID: WP_011710258.1 Length: 702
+Range 1: 146 to 165
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/21(52%), Positives:13/21(61%), Gaps:2/21(9%)
+
+Query  4    EKEKPFPSWDGESANS-FHLK  23
+            +KE P P WD    NS +HLK
+Sbjct  146  QKEIPIPNWD-ATTNSIYHLK  165
+
+
+
+
+>outer membrane protein assembly factor BamA [Aliarcobacter cryaerophilus]
+Sequence ID: WP_121443285.1 Length: 749
+Range 1: 193 to 209
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  193  NKEKE--FASWWFGQSDGE  209
+
+
+
+
+>outer membrane protein assembly factor BamA [Malaciobacter mytili]
+Sequence ID: WP_114841897.1 Length: 750
+Range 1: 193 to 209
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  193  NKEKE--FASWFFGRNDGE  209
+
+
+
+
+>outer membrane protein assembly factor BamA [Aliarcobacter trophiarum]
+Sequence ID: WP_115428267.1 Length: 752
+Range 1: 193 to 209
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  193  NKEKE--FASWWFGQSDGE  209
+
+
+
+
+>outer membrane protein assembly factor BamA [Arcobacter cloacae]
+Sequence ID: WP_129013943.1 Length: 752
+Range 1: 199 to 215
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  199  NKEKE--FASWWFGQNDGE  215
+
+
+
+
+>outer membrane protein assembly factor BamA [Aliarcobacter lanthieri]
+Sequence ID: WP_026807824.1 Length: 752
+Range 1: 193 to 209
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  193  NKEKE--FASWWFGQNDGE  209
+
+
+
+
+>outer membrane protein assembly factor BamA [Aliarcobacter vitoriensis]
+Sequence ID: WP_418185592.1 Length: 752
+Range 1: 193 to 209
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  193  NKEKE--FASWWFGQNDGE  209
+
+
+
+
+>outer membrane protein assembly factor BamA [Malaciobacter pacificus]
+Sequence ID: WP_130233462.1 Length: 756
+Range 1: 193 to 209
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  193  NKEKE--FASWWFGQNDGE  209
+
+
+
+
+>outer membrane protein assembly factor BamA [Arcobacter aquimarinus]
+Sequence ID: WP_129094224.1 Length: 756
+Range 1: 199 to 215
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  199  NKEKE--FASWWFGQNDGE  215
+
+
+
+
+>outer membrane protein assembly factor BamA [Aliarcobacter hispanicus]
+Sequence ID: WP_522735187.1 Length: 757
+Range 1: 193 to 209
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  193  NKEKE--FASWWFGQNDGE  209
+
+
+
+
+>outer membrane protein assembly factor BamA [Arcobacter venerupis]
+Sequence ID: WP_228201912.1 Length: 758
+Range 1: 193 to 209
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  193  NKEKE--FASWWFGQNDGE  209
+
+
+
+
+>outer membrane protein assembly factor BamA [Arcobacter defluvii]
+Sequence ID: WP_228712397.1 Length: 761
+Range 1: 193 to 209
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:11/19(58%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  2    NKEKEKPFPSW-----DGE  15
+            NKEKE  F SW     DGE
+Sbjct  193  NKEKE--FASWWFGQNDGE  209
+
+
+
+
+>WD40/YVTN/BNR-like repeat-containing protein [Marinicella rhabdoformis]
+Sequence ID: WP_154224456.1 Length: 1088
+Range 1: 811 to 825
+
+Score:29.1 bits(61), Expect:182, 
+Method:, 
+Identities:9/15(60%), Positives:10/15(66%), Gaps:5/15(33%)
+
+Query  4    EKEK-----PFPSWD  13
+            EKEK     P+PSWD
+Sbjct  811  EKEKDNQDTPYPSWD  825
+
+
+
+
+>ring-infected erythrocyte surface antigen domain-containing protein [Bacillus toyonensis]
+Sequence ID: WP_200204262.1 Length: 1557
+Range 1: 1532 to 1550
+
+Score:29.1 bits(61), Expect:183, 
+Method:, 
+Identities:9/19(47%), Positives:11/19(57%), Gaps:7/19(36%)
+
+Query  3     KEKEK-------PFPSWDG  14
+             KEK+K       PFP W+G
+Sbjct  1532  KEKDKVWLIMGKPFPAWNG  1550
+
+
+
+
+>type I polyketide synthase [Yinghuangia seranimata]
+Sequence ID: WP_281471524.1 Length: 2006
+Range 1: 173 to 183
+
+Score:29.1 bits(61), Expect:183, 
+Method:, 
+Identities:9/12(75%), Positives:10/12(83%), Gaps:1/12(8%)
+
+Query  5    KEKPFPSWDGES  16
+            KE PFP WDG+S
+Sbjct  173  KE-PFPEWDGDS  183
+
+
+
+
+>DUF4389 domain-containing protein [Oceanospirillum linum]
+Sequence ID: WP_274378413.1 Length: 104
+Range 1: 76 to 92
+
+Score:28.6 bits(60), Expect:239, 
+Method:, 
+Identities:11/18(61%), Positives:12/18(66%), Gaps:4/18(22%)
+
+Query  2   NKEKEKPFP--SW-DGES  16
+           N E EKPFP   W +GES
+Sbjct  76  NRE-EKPFPFTAWPEGES  92
+
+
+
+
+>immunoglobulin-like domain-containing protein [Vitiosangium cumulatum]
+Sequence ID: WP_501976266.1 Length: 149
+Range 1: 129 to 142
+
+Score:28.6 bits(60), Expect:245, 
+Method:, 
+Identities:9/14(64%), Positives:9/14(64%), Gaps:4/14(28%)
+
+Query  12   WDGES----ANSFH  21
+            WDGES     NSFH
+Sbjct  129  WDGESEEVVSNSFH  142
+
+
+
+
+>hypothetical protein [Chryseobacterium oryzae]
+Sequence ID: WP_243577573.1 Length: 168
+Range 1: 17 to 28
+
+Score:28.6 bits(60), Expect:246, 
+Method:, 
+Identities:9/12(75%), Positives:10/12(83%), Gaps:1/12(8%)
+
+Query  1   CNKEKE-KPFPS  11
+           CNK K+ KPFPS
+Sbjct  17  CNKNKDTKPFPS  28
+
+
+
+
+>hypothetical protein [Pseudodesulfovibrio sediminis]
+Sequence ID: WP_229593530.1 Length: 172
+Range 1: 54 to 70
+
+Score:28.6 bits(60), Expect:247, 
+Method:, 
+Identities:10/17(59%), Positives:12/17(70%), Gaps:3/17(17%)
+
+Query  5   KEKPFPSW---DGESAN  18
+           K+KPFP     +GESAN
+Sbjct  54  KDKPFPNSRPPNGESAN  70
+
+
+
+
+>QcrA and Rieske domain-containing protein [Humiphilus diazotrophicus]
+Sequence ID: WP_497800223.1 Length: 201
+Range 1: 86 to 97
+
+Score:28.6 bits(60), Expect:248, 
+Method:, 
+Identities:9/12(75%), Positives:9/12(75%), Gaps:1/12(8%)
+
+Query  8   PFP-SWDGESAN  18
+           PF  SWDGE AN
+Sbjct  86  PFSNSWDGETAN  97
+
+
+
+
+>S1C family serine protease [Siminovitchia jepli]
+Sequence ID: WP_413066490.1 Length: 269
+Range 1: 41 to 53
+
+Score:28.6 bits(60), Expect:251, 
+Method:, 
+Identities:9/13(69%), Positives:9/13(69%), Gaps:3/13(23%)
+
+Query  3   KEKEKP---FPSW  12
+           KEKEKP   FP W
+Sbjct  41  KEKEKPVRRFPRW  53
+
+
+
+
+>class I SAM-dependent methyltransferase [Natronobeatus ordinarius]
+Sequence ID: WP_255192463.1 Length: 277
+Range 1: 182 to 189
+
+Score:28.6 bits(60), Expect:251, 
+Method:, 
+Identities:7/8(88%), Positives:7/8(87%), Gaps:0/8(0%)
+
+Query  8    PFPSWDGE  15
+            PFP WDGE
+Sbjct  182  PFPAWDGE  189
+
+
+
+
+>hypothetical protein [Natronosporangium hydrolyticum]
+Sequence ID: WP_239677023.1 Length: 286
+Range 1: 95 to 103
+
+Score:28.6 bits(60), Expect:251, 
+Method:, 
+Identities:9/12(75%), Positives:9/12(75%), Gaps:3/12(25%)
+
+Query  11   SWDGESANSFHL  22
+            SWDGE   SFHL
+Sbjct  95   SWDGE---SFHL  103
+
+
+
+
+>CobW C-terminal domain-containing protein [Clavibacter rahimiani]
+Sequence ID: WP_445443056.1 Length: 357
+Range 1: 347 to 354
+
+Score:28.6 bits(60), Expect:252, 
+Method:, 
+Identities:7/8(88%), Positives:7/8(87%), Gaps:0/8(0%)
+
+Query  8    PFPSWDGE  15
+            PFP WDGE
+Sbjct  347  PFPAWDGE  354
+
+
+
+
+>YqgU-like beta propeller domain-containing protein [Sutcliffiella horikoshii]
+Sequence ID: WP_088018855.1 Length: 376
+Range 1: 35 to 54
+
+Score:28.6 bits(60), Expect:253, 
+Method:, 
+Identities:13/27(48%), Positives:14/27(51%), Gaps:11/27(40%)
+
+Query  2   NKEKEKPF-PSWDGESANSFH---LKK  24
+           N EK+KPF PS        FH   LKK
+Sbjct  35  NQEKQKPFNPS-------NFHKEPLKK  54
+
+
+
+
+>Gfo/Idh/MocA family protein [Sedimentisphaera cyanobacteriorum]
+Sequence ID: WP_077541304.1 Length: 386
+Range 1: 230 to 244
+
+Score:28.6 bits(60), Expect:253, 
+Method:, 
+Identities:11/19(58%), Positives:12/19(63%), Gaps:4/19(21%)
+
+Query  2    NKEKEKPFPSWDGESANSF  20
+            NK   KPF SW G+ AN F
+Sbjct  230  NK---KPFHSW-GQTANPF  244
+
+
+
+
+>MULTISPECIES: hypothetical protein [Butyricimonas]
+Sequence ID: WP_151411544.1 Length: 421
+Range 1: 298 to 312
+
+Score:28.6 bits(60), Expect:253, 
+Method:, 
+Identities:10/15(67%), Positives:11/15(73%), Gaps:2/15(13%)
+
+Query  8    PFPSWDG--ESANSF  20
+            PFPSW+G  ES N F
+Sbjct  298  PFPSWNGLLESINIF  312
+
+
+
+
+>aspartate aminotransferase family protein [Streptomyces regalis]
+Sequence ID: WP_062704988.1 Length: 422
+Range 1: 158 to 178
+
+Score:28.6 bits(60), Expect:253, 
+Method:, 
+Identities:11/21(52%), Positives:11/21(52%), Gaps:5/21(23%)
+
+Query  8    PFPS-----WDGESANSFHLK  23
+            PFPS     WD E A  F LK
+Sbjct  158  PFPSAYRYGWDEETATGFALK  178
+
+
+
+
+>CDP-diacylglycerol--serine O-phosphatidyltransferase [Aliikangiella aequoris]
+Sequence ID: WP_454473283.1 Length: 451
+Range 1: 349 to 359
+
+Score:28.6 bits(60), Expect:254, 
+Method:, 
+Identities:10/13(77%), Positives:10/13(76%), Gaps:3/13(23%)
+
+Query  12   W-DGESANSFHLK  23
+            W DGE  NSFHLK
+Sbjct  349  WKDGE--NSFHLK  359
+
+
+
+
+>MULTISPECIES: CDP-diacylglycerol--serine O-phosphatidyltransferase [Pantoea]
+Sequence ID: WP_096073682.1 Length: 451
+Range 1: 349 to 359
+
+Score:28.6 bits(60), Expect:254, 
+Method:, 
+Identities:10/13(77%), Positives:10/13(76%), Gaps:3/13(23%)
+
+Query  12   W-DGESANSFHLK  23
+            W DGE  NSFHLK
+Sbjct  349  WKDGE--NSFHLK  359
+
+
+
+
+>MULTISPECIES: DUF1329 domain-containing protein [Pseudomonadaceae]
+Sequence ID: WP_080050867.1 Length: 452
+Range 1: 53 to 67
+
+Score:28.6 bits(60), Expect:254, 
+Method:, 
+Identities:10/15(67%), Positives:11/15(73%), Gaps:3/15(20%)
+
+Query  10  PSWDG--E-SANSFH  21
+           PSW+G  E SAN FH
+Sbjct  53  PSWEGGLEASANAFH  67
+
+
+
+
+>arginine-ornithine antiporter [Pradoshia eiseniae]
+Sequence ID: WP_104849489.1 Length: 471
+Range 1: 313 to 333
+
+Score:28.6 bits(60), Expect:254, 
+Method:, 
+Identities:11/21(52%), Positives:12/21(57%), Gaps:6/21(28%)
+
+Query  5    KEKPFPSW------DGESANS  19
+            KEK FPSW      +G  ANS
+Sbjct  313  KEKLFPSWFAKVNKNGAPANS  333
+
+
+
+
+>methylation-associated defense system protein MAD7 family protein [Planktothrix paucivesiculata]
+Sequence ID: WP_083622952.1 Length: 520
+Range 1: 373 to 385
+
+Score:28.6 bits(60), Expect:254, 
+Method:, 
+Identities:10/15(67%), Positives:11/15(73%), Gaps:2/15(13%)
+
+Query  5    KEKPFPSWDGESANS  19
+            KEK F  WDG+ ANS
+Sbjct  373  KEK-F-AWDGDTANS  385
+
+
+
+
+>lysine--tRNA ligase [Treponema primitia]
+Sequence ID: WP_015707479.1 Length: 550
+Range 1: 200 to 219
+
+Score:28.6 bits(60), Expect:254, 
+Method:, 
+Identities:13/23(57%), Positives:15/23(65%), Gaps:5/23(21%)
+
+Query  1    CNKEK-EKPFP-SWDGESANSFH  21
+            CNK+  E   P SWDGE A S+H
+Sbjct  200  CNKDTTE---PDSWDGEWALSYH  219
+
+
+
+
+>RelA/SpoT family protein [Conexibacter woesei]
+Sequence ID: WP_012934657.1 Length: 714
+Range 1: 625 to 634
+
+Score:28.6 bits(60), Expect:255, 
+Method:, 
+Identities:8/10(80%), Positives:8/10(80%), Gaps:0/10(0%)
+
+Query  11   SWDGESANSF  20
+            SWDGE A SF
+Sbjct  625  SWDGEAATSF  634
+
+
+
+
+>aconitate hydratase [Bacteroides stercoris]
+Sequence ID: WP_005657193.1 Length: 747
+Range 1: 542 to 549
+
+Score:28.6 bits(60), Expect:255, 
+Method:, 
+Identities:7/8(88%), Positives:7/8(87%), Gaps:0/8(0%)
+
+Query  8    PFPSWDGE  15
+            PFP WDGE
+Sbjct  542  PFPAWDGE  549
+
+
+
+
+>aconitate hydratase [Prevotella heparinolytica]
+Sequence ID: WP_106069001.1 Length: 747
+Range 1: 542 to 549
+
+Score:28.6 bits(60), Expect:255, 
+Method:, 
+Identities:7/8(88%), Positives:7/8(87%), Gaps:0/8(0%)
+
+Query  8    PFPSWDGE  15
+            PFP WDGE
+Sbjct  542  PFPAWDGE  549
+
+
+
+
+>aconitate hydratase [Anaerorudis cellulosivorans]
+Sequence ID: WP_264404711.1 Length: 749
+Range 1: 544 to 551
+
+Score:28.6 bits(60), Expect:255, 
+Method:, 
+Identities:7/8(88%), Positives:7/8(87%), Gaps:0/8(0%)
+
+Query  8    PFPSWDGE  15
+            PFP WDGE
+Sbjct  544  PFPAWDGE  551
+
+
+
+
+>RelA/SpoT family protein [Conexibacter stalactiti]
+Sequence ID: WP_318597500.1 Length: 757
+Range 1: 668 to 677
+
+Score:28.6 bits(60), Expect:255, 
+Method:, 
+Identities:8/10(80%), Positives:8/10(80%), Gaps:0/10(0%)
+
+Query  11   SWDGESANSF  20
+            SWDGE A SF
+Sbjct  668  SWDGEAATSF  677
+
+
+
+
+
+
+
+		
+
+
