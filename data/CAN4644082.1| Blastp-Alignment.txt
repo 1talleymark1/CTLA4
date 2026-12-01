@@ -1,0 +1,2877 @@
+RID: GYCRT7AN016	
+Job Title:emb|CAN4644082.1|				
+Program: BLASTP 
+Database: nr All non-redundant GenBank CDS translations+PDB+SwissProt+PIR+PRF excluding environmental samples from WGS projects
+Query #1: unnamed protein product [Chloris chloris chloris] Query ID: emb|CAN4644082.1 Length: 229
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E    Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value  Ident  Len        Accession        
+unnamed protein product [Chloris chloris chloris]                 Chloris chlo... NA              1471635    476    476   100%  4e-169 100.00 229        CAN4644082.1     
+PREDICTED: cytotoxic T-lymphocyte protein 4 [Corvus...            Corvus brach... American crow   85066      460    460   100%  8e-163 95.63  229        XP_008632920.1   
+cytotoxic T-lymphocyte protein 4 [Cyanocitta cristata]            Cyanocitta c... blue jay        28727      459    459   100%  1e-162 96.07  229        KAM4776777.1     
+cytotoxic T-lymphocyte protein 4 [Corvus moneduloides]            Corvus moned... New Caledoni... 1196302    459    459   100%  2e-162 95.20  229        XP_031971256.1   
+cytotoxic T-lymphocyte protein 4 [Aphelocoma coerulescens]        Aphelocoma c... scrub jay       39617      457    457   100%  1e-161 95.63  229        XP_068877602.1   
+cytotoxic T-lymphocyte protein 4 [Coloeus monedula]               Coloeus mone... jackdaw         30423      456    456   100%  2e-161 94.76  229        XP_082141042.1   
+cytotoxic T-lymphocyte protein 4 [Lichenostomus cassidix]         Lichenostomu... helmeted hon... 1497555    449    449   100%  1e-158 93.45  229        XP_084922382.1   
+cytotoxic T-lymphocyte protein 4 [Lycocorax pyrrhopterus...       Lycocorax py... NA              2767082    448    448   100%  5e-158 93.45  229        KAN7286661.1     
+cytotoxic T-lymphocyte protein 4 [Prinia subflava]                Prinia subflava tawny-flanke... 208062     446    446   100%  4e-157 92.14  229        XP_063255874.1   
+cytotoxic T-lymphocyte protein 4 [Cinclus cinclus]                Cinclus cinclus NA              127875     444    444   100%  1e-156 92.14  229        XP_062354508.1   
+unnamed protein product [Phylloscopus trochilus]                  Phylloscopus... Willow warbler  9182       444    444   100%  2e-156 92.14  229        CAR9204452.1     
+cytotoxic T-lymphocyte protein 4 [Agelaius tricolor]              Agelaius tri... tricolored b... 9191       443    443   100%  4e-156 92.14  229        XP_071290334.1   
+cytotoxic T-lymphocyte protein 4 [Parus major]                    Parus major     Great Tit       9157       443    443   100%  4e-156 91.70  229        XP_033372069.1   
+cytotoxic T-lymphocyte protein 4 [Pseudopodoces humilis]          Pseudopodoce... Tibetan grou... 181119     443    443   100%  4e-156 91.70  229        XP_005519930.1   
+cytotoxic T-lymphocyte protein 4 [Poecile montanus]               Poecile mont... willow tit      48895      443    443   100%  4e-156 91.70  229        KAO2546712.1     
+cytotoxic T-lymphocyte protein 4 [Agelaius phoeniceus]            Agelaius pho... red-winged b... 39638      442    442   100%  7e-156 92.14  229        XP_054492702.2   
+unnamed protein product [Phylloscopus trochilus]                  Phylloscopus... Willow warbler  9182       442    442   100%  8e-156 91.70  229        CAR9185088.1     
+cytotoxic T-lymphocyte protein 4 [Geothlypis trichas]             Geothlypis t... common yello... 135433     442    442   100%  8e-156 92.14  229        KAL9848360.1     
+cytotoxic T-lymphocyte protein 4 [Poecile atricapillus]           Poecile atri... Black-capped... 48891      442    442   100%  1e-155 91.27  229        XP_058695948.1   
+unnamed protein product [Coccothraustes coccothraustes]           Coccothraust... hawfinch        37609      442    442   100%  1e-155 92.14  229        CAN8218981.1     
+cytotoxic T-lymphocyte protein 4 [Cyanistes caeruleus]            Cyanistes ca... blue tit        156563     441    441   100%  2e-155 91.70  229        XP_023787301.1   
+cytotoxic T-lymphocyte protein 4 [Melozone crissalis]             Melozone cri... California t... 40204      441    441   100%  2e-155 91.70  229        XP_054134405.1   
+cytotoxic T-lymphocyte protein 4 [Molothrus aeneus]               Molothrus ae... bronzed cowbird 84833      441    441   100%  3e-155 91.70  229        XP_066409979.1   
+cytotoxic T-lymphocyte protein 4 isoform X1 [Geospiza fortis]     Geospiza fortis medium groun... 48883      440    440   100%  7e-155 91.70  229        XP_005415965.1   
+cytotoxic T-lymphocyte protein 4 [Sturnus vulgaris]               Sturnus vulg... Common starling 9172       438    438   99%   2e-154 91.59  226        XP_014735824.1   
+cytotoxic T-lymphocyte protein 4 [Molothrus ater]                 Molothrus ater  NA              84834      438    438   100%  3e-154 91.27  229        XP_036242933.1   
+cytotoxic T-lymphocyte protein 4 [Anomalospiza imberbis]          Anomalospiza... NA              187417     438    438   100%  4e-154 90.39  229        XP_068052208.1   
+cytotoxic T-lymphocyte protein 4 [Zonotrichia leucophrys...       Zonotrichia ... NA              257770     437    437   100%  6e-154 90.83  229        XP_064574915.1   
+unnamed protein product [Spinus spinus]                           Spinus spinus   Eurasian siskin 160760     437    437   100%  6e-154 90.83  229        CAM5978310.1     
+cytotoxic T-lymphocyte protein 4 [Zonotrichia albicollis]         Zonotrichia ... white-throat... 44394      437    437   100%  6e-154 90.83  229        XP_005484199.1   
+cytotoxic T-lymphocyte protein 4 [Melospiza melodia melodia]      Melospiza me... NA              1914991    437    437   100%  1e-153 90.39  229        XP_063017459.1   
+unnamed protein product [Loxia curvirostra]                       Loxia curvir... red crossbill   64802      436    436   100%  2e-153 91.27  229        CAS0137937.1     
+hypothetical protein PW161_011546 [Poephila acuticauda hecki]     Poephila acu... NA              344064     436    436   100%  2e-153 90.39  229        KAN7820786.1     
+cytotoxic T-lymphocyte protein 4 [Fringilla coelebs]              Fringilla co... chaffinch       37598      436    436   100%  2e-153 90.83  229        XP_084065158.1   
+cytotoxic T-lymphocyte protein 4 [Haemorhous mexicanus]           Haemorhous m... house finch     30427      436    436   100%  3e-153 90.39  229        XP_059709236.1   
+cytotoxic T-lymphocyte protein 4 [Lonchura striata]               Lonchura str... white-rumped... 40157      436    436   100%  3e-153 90.39  229        XP_031361179.2   
+unnamed protein product [Chloris chloris]                         Chloris chloris European gre... 37601      435    435   100%  4e-153 90.39  229        CAN8885920.1     
+cytotoxic T-lymphocyte protein 4-like [Vidua macroura]            Vidua macroura  Pin-tailed w... 187451     435    435   100%  6e-153 90.39  229        XP_053838892.1   
+cytotoxic T-lymphocyte protein 4 isoform X1 [Pithys albifrons...  Pithys albif... NA              3385563    435    435   100%  7e-153 89.52  231        XP_071418306.1   
+cytotoxic T-lymphocyte protein 4 [Malurus melanocephalus]         Malurus mela... red-backed f... 175006     435    435   100%  8e-153 89.52  229        XP_057228871.1   
+cytotoxic T-lymphocyte protein 4 [Melospiza georgiana]            Melospiza ge... NA              44398      434    434   100%  8e-153 90.39  229        XP_057884308.1   
+cytotoxic T-lymphocyte protein 4 [Acridotheres tristis]           Acridotheres... common myna     279927     434    434   99%   9e-153 90.71  226        KAM7049614.1     
+unnamed protein product [Fringilla coelebs]                       Fringilla co... chaffinch       37598      434    434   100%  1e-152 90.39  229        CAM5967871.1     
+cytotoxic T-lymphocyte protein 4 isoform X1 [Myiozetetes...       Myiozetetes ... NA              478635     434    434   100%  1e-152 90.39  229        XP_050196067.1   
+unnamed protein product [Chloris chloris]                         Chloris chloris European gre... 37601      434    434   100%  2e-152 90.39  229        CAN8882091.1     
+cytotoxic T-lymphocyte protein 4 [Taeniopygia guttata]            Taeniopygia ... zebra finch     59729      434    434   100%  2e-152 89.52  229        XP_030133490.1   
+cytotoxic T-lymphocyte protein 4-like [Vidua chalybeata]          Vidua chalyb... NA              81927      433    433   100%  2e-152 89.96  229        XP_053804204.1   
+cytotoxic T-lymphocyte protein 4 [Serinus canaria]                Serinus canaria Common canary   9135       432    432   100%  5e-152 89.96  229        XP_018767151.2   
+cytotoxic T-lymphocyte protein 4 isoform X1 [Empidonax traillii]  Empidonax tr... willow flyca... 164674     432    432   100%  6e-152 89.96  229        XP_027735993.1   
+cytotoxic T-lymphocyte protein 4 [Hirundo rustica]                Hirundo rustica Barn swallow    43150      432    432   97%   1e-151 91.93  223        XP_039925926.1   
+cytotoxic T-lymphocyte protein 4 isoform X1 [Onychostruthus...    Onychostruth... white-rumped... 356909     431    431   100%  1e-151 89.96  229        XP_041259332.1   
+hypothetical protein Nmel_009877 [Mimus melanotis]                Mimus melanotis San Cristoba... 245851     431    431   100%  2e-151 89.08  229        KAL2302448.1     
+hypothetical protein DV515_00008332 [Chloebia gouldiae]           Chloebia gou... Gouldian finch  44316      431    431   100%  3e-151 88.65  229        RLW01046.1       
+cytotoxic T-lymphocyte protein 4 isoform X1 [Chiroxiphia...       Chiroxiphia ... lance-tailed... 296741     430    430   100%  8e-151 89.08  229        XP_032548899.1   
+cytotoxic T-lymphocyte protein 4 [Motacilla alba alba]            Motacilla al... NA              1094192    429    429   97%   9e-151 91.93  223        XP_037998577.1   
+cytotoxic T-lymphocyte protein 4 isoform X1 [Pipra filicauda]     Pipra filicauda Wire-tailed ... 649802     429    429   100%  1e-150 89.52  229        XP_027587215.1   
+Cytotoxic T-lymphocyte protein 4 [Lonchura striata]               Lonchura str... white-rumped... 40157      432    432   99%   1e-150 90.27  314        OWK55360.1       
+cytotoxic T-lymphocyte protein 4 [Passer montanus]                Passer montanus Eurasian tre... 9160       428    428   100%  4e-150 89.08  229        XP_039589402.1   
+cytotoxic T-lymphocyte protein 4 [Pseudopipra pipra]              Pseudopipra ... NA              415032     427    427   100%  5e-150 88.65  229        XP_064516730.1   
+unnamed protein product [Sitta europaea]                          Sitta europaea  wood nuthatch   50251      427    427   100%  6e-150 88.65  229        CAM5966203.1     
+cytotoxic T-lymphocyte protein 4 [Corapipo altera]                Corapipo altera White-ruffed... 415028     427    427   100%  1e-149 88.65  229        XP_027492577.1   
+unnamed protein product [Pyrrhula pyrrhula]                       Pyrrhula pyr... Eurasian bul... 37607      425    425   100%  7e-149 89.08  229        CAR1415889.1     
+PREDICTED: cytotoxic T-lymphocyte protein 4 isoform X1...         Lepidothrix ... blue-crowned... 321398     425    425   100%  7e-149 87.77  229        XP_017691578.1   
+cytotoxic T-lymphocyte protein 4 [Passer domesticus]              Passer domes... house sparrow   48849      424    424   100%  8e-149 88.21  229        XP_064290307.1   
+hypothetical protein PW161_011546 [Poephila acuticauda hecki]     Poephila acu... NA              344064     424    424   97%   1e-148 90.09  222        KAN7820785.1     
+cytotoxic T-lymphocyte protein 4 [Manacus candei]                 Manacus candei  White-collar... 415023     424    424   100%  2e-148 87.77  229        XP_051642861.1   
+cytotoxic T-lymphocyte protein 4 [Neopelma chrysocephalum]        Neopelma chr... saffron-cres... 114329     422    422   100%  4e-148 88.65  229        XP_027534188.1   
+LOW QUALITY PROTEIN: cytotoxic T-lymphocyte protein 4...          Leptosomus d... cuckoo roller   188344     422    422   100%  8e-148 87.34  229        XP_009954345.2   
+cytotoxic T-lymphocyte protein 4 isoform X1 [Manacus vitellinus]  Manacus vite... golden-colla... 328815     419    419   100%  9e-147 87.34  229        XP_008929330.1   
+CTLA4 protein [Lanius ludovicianus]                               Lanius ludov... NA              28713      417    417   90%   2e-146 99.02  205        NWT88103.1       
+PREDICTED: cytotoxic T-lymphocyte protein 4 isoform X1...         Acanthisitta... rifleman        57068      414    414   100%  9e-145 86.03  227        XP_009074674.1   
+Cytotoxic T-lymphocyte protein 4, partial [Corvus brachyrhynchos] Corvus brach... American crow   85066      409    409   90%   4e-143 96.10  205        KFO59902.1       
+CTLA4 protein [Aphelocoma coerulescens]                           Aphelocoma c... scrub jay       39617      407    407   90%   2e-142 96.10  205        NWY11254.1       
+CTLA4 protein [Falcunculus frontatus]                             Falcunculus ... Eastern shri... 254539     404    404   90%   7e-141 95.12  205        NWW23722.1       
+CTLA4 protein [Oriolus oriolus]                                   Oriolus oriolus Eurasian gol... 181099     403    403   90%   1e-140 95.12  205        NXO14523.1       
+CTLA4 protein [Gymnorhina tibicen]                                Gymnorhina t... Australian m... 9132       403    403   90%   1e-140 94.63  205        NXM39329.1       
+CTLA4 protein [Pteruthius melanotis]                              Pteruthius m... NA              357074     403    403   90%   1e-140 95.12  205        NXY04718.1       
+CTLA4 protein [Chaetorhynchus papuensis]                          Chaetorhynch... pygmy drongo    254446     402    402   90%   2e-140 94.63  205        NXD97925.1       
+CTLA4 protein [Mohoua ochrocephala]                               Mohoua ochro... NA              874463     402    402   90%   2e-140 94.63  205        NXA59005.1       
+CTLA4 protein [Machaerirhynchus nigripectus]                      Machaerirhyn... NA              1160894    401    401   90%   7e-140 94.15  205        NWV87724.1       
+CTLA4 protein [Quiscalus mexicanus]                               Quiscalus me... Great-tailed... 64278      400    400   90%   9e-140 93.66  205        NXQ72067.1       
+CTLA4 protein [Mystacornis crossleyi]                             Mystacornis ... NA              98133      400    400   90%   9e-140 94.63  205        NXS21892.1       
+CTLA4 protein [Cisticola juncidis]                                Cisticola ju... NA              52622      400    400   90%   1e-139 93.66  205        NXO29715.1       
+CTLA4 protein [Daphoenositta chrysoptera]                         Daphoenositt... varied sittella 254528     400    400   90%   1e-139 94.15  205        NWV46628.1       
+CTLA4 protein [Erpornis zantholeuca]                              Erpornis zan... NA              1112836    400    400   90%   2e-139 93.66  205        NXS81198.1       
+CTLA4 protein [Hirundo rustica]                                   Hirundo rustica Barn swallow    43150      400    400   90%   2e-139 93.17  205        NXW68905.1       
+CTLA4 protein [Hippolais icterina]                                Hippolais ic... icterine war... 68497      400    400   90%   2e-139 93.66  205        NXR51833.1       
+CTLA4 protein [Illadopsis cleaveri]                               Illadopsis c... blackcap ill... 201329     400    400   90%   2e-139 93.17  205        NXM55044.1       
+CTLA4 protein [Struthidea cinerea]                                Struthidea c... NA              181839     400    400   90%   2e-139 94.15  205        NXB62849.1       
+CTLA4 protein [Leiothrix lutea]                                   Leiothrix lutea red-billed l... 36275      399    399   90%   4e-139 93.66  205        NXP33563.1       
+CTLA4 protein [Polioptila caerulea]                               Polioptila c... NA              66707      399    399   90%   4e-139 93.66  205        NWS31023.1       
+CTLA4 protein [Orthonyx spaldingii]                               Orthonyx spa... northern cho... 38397      399    399   90%   5e-139 93.66  205        NXC06161.1       
+CTLA4 protein [Leucopsar rothschildi]                             Leucopsar ro... NA              127929     399    399   90%   5e-139 93.17  205        NXB50868.1       
+CTLA4 protein [Aleadryas rufinucha]                               Aleadryas ru... rufous-naped... 461220     399    399   90%   6e-139 93.66  205        NXC63662.1       
+CTLA4 protein [Myiagra hebetior]                                  Myiagra hebe... NA              381031     399    399   90%   6e-139 94.15  205        NXH27063.1       
+CTLA4 protein [Ptilorrhoa leucosticta]                            Ptilorrhoa l... NA              449384     399    399   90%   7e-139 93.66  205        NXE34270.1       
+CTLA4 protein [Ifrita kowaldi]                                    Ifrita kowaldi  blue-capped ... 461245     399    399   90%   7e-139 93.66  205        NWW59096.1       
+CTLA4 protein [Pachycephala philippinensis]                       Pachycephala... yellow-belll... 449367     399    399   90%   7e-139 93.17  205        NXI00707.1       
+CTLA4 protein [Catharus fuscescens]                               Catharus fus... veery           159581     398    398   90%   7e-139 93.17  205        NXQ51048.1       
+CTLA4 protein [Platysteira castanea]                              Platysteira ... NA              1160851    398    398   90%   8e-139 93.17  205        NWU21835.1       
+
+
+Alignments:
+
+>unnamed protein product [Chloris chloris chloris]
+Sequence ID: CAN4644082.1 Length: 229
+>unnamed protein product [Chloris chloris chloris]
+Sequence ID: CAN4661283.1 Length: 229 
+Range 1: 1 to 229
+
+Score:476 bits(1225), Expect:4e-169, 
+Method:Compositional matrix adjust., 
+Identities:229/229(100%), Positives:229/229(100%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP
+Sbjct  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+
+
+
+
+>PREDICTED: cytotoxic T-lymphocyte protein 4 [Corvus brachyrhynchos]
+Sequence ID: XP_008632920.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 [Corvus cornix cornix]
+Sequence ID: XP_010404969.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 [Corvus hawaiiensis]
+Sequence ID: XP_048166084.1 Length: 229
+>unnamed protein product [Pica pica]
+Sequence ID: CAN4703854.1 Length: 229
+>unnamed protein product [Pica pica]
+Sequence ID: CAN6064371.1 Length: 229 
+Range 1: 1 to 229
+
+Score:460 bits(1183), Expect:8e-163, 
+Method:Compositional matrix adjust., 
+Identities:219/229(96%), Positives:224/229(97%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICASSYTTEFKTF VE++IQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASSYTTEFKTFFVEEIIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+EKPFPSWDGESANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEREKPFPSWDGESANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Cyanocitta cristata]
+Sequence ID: KAM4776777.1 Length: 229
+Range 1: 1 to 229
+
+Score:459 bits(1182), Expect:1e-162, 
+Method:Compositional matrix adjust., 
+Identities:220/229(96%), Positives:223/229(97%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDGESANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKESEKPFPSWDGESANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Corvus moneduloides]
+Sequence ID: XP_031971256.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 [Corvus kubaryi]
+Sequence ID: XP_041897316.1 Length: 229 
+Range 1: 1 to 229
+
+Score:459 bits(1180), Expect:2e-162, 
+Method:Compositional matrix adjust., 
+Identities:218/229(95%), Positives:224/229(97%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICASSYTTEFKTF VE++IQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASSYTTEFKTFFVEEIIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCN+E+EKPFPSWDGESANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNQEREKPFPSWDGESANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Aphelocoma coerulescens]
+Sequence ID: XP_068877602.1 Length: 229
+Range 1: 1 to 229
+
+Score:457 bits(1175), Expect:1e-161, 
+Method:Compositional matrix adjust., 
+Identities:219/229(96%), Positives:222/229(96%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDDFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDGESANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKESEKPFPSWDGESANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Coloeus monedula]
+Sequence ID: XP_082141042.1 Length: 229
+Range 1: 1 to 229
+
+Score:456 bits(1174), Expect:2e-161, 
+Method:Compositional matrix adjust., 
+Identities:217/229(95%), Positives:223/229(97%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVA+LVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVATLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICASSYT EFKTF VE++IQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASSYTMEFKTFFVEEIIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+EKPFPSWDGESANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEREKPFPSWDGESANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Lichenostomus cassidix]
+Sequence ID: XP_084922382.1 Length: 229
+Range 1: 1 to 229
+
+Score:449 bits(1156), Expect:1e-158, 
+Method:Compositional matrix adjust., 
+Identities:214/229(93%), Positives:219/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVA LVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVARLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VEKVIQCHV+PGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVEKVIQCHVSPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAFLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+E+PFPSWDGESANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEREQPFPSWDGESANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Lycocorax pyrrhopterus obiensis]
+Sequence ID: KAN7286661.1 Length: 229
+Range 1: 1 to 229
+
+Score:448 bits(1152), Expect:5e-158, 
+Method:Compositional matrix adjust., 
+Identities:214/229(93%), Positives:220/229(96%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRSTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+EKPFPSWDGESANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEREKPFPSWDGESANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Prinia subflava]
+Sequence ID: XP_063255874.1 Length: 229
+Range 1: 1 to 229
+
+Score:446 bits(1146), Expect:4e-157, 
+Method:Compositional matrix adjust., 
+Identities:211/229(92%), Positives:218/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLS+ VTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSVFVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTE+CASSYTTEFKTF VEKVIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEVCASSYTTEFKTFFVEKVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSII+SA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIVSAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFP WDGESA+SF  KK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPCWDGESASSFQSKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Cinclus cinclus]
+Sequence ID: XP_062354508.1 Length: 229
+>unnamed protein product [Cinclus cinclus]
+Sequence ID: CAR6117262.1 Length: 229
+>unnamed protein product [Cinclus cinclus]
+Sequence ID: CAR6117271.1 Length: 229 
+Range 1: 1 to 229
+
+Score:444 bits(1143), Expect:1e-156, 
+Method:Compositional matrix adjust., 
+Identities:211/229(92%), Positives:218/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTP QNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRFTEICASSYTMEFKTFFVEEVIQCHVTPSQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+EKPFPSWDGE ANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEREKPFPSWDGEPANSFQLKK  229
+
+
+
+
+>unnamed protein product [Phylloscopus trochilus]
+Sequence ID: CAR9204452.1 Length: 229
+Range 1: 1 to 229
+
+Score:444 bits(1141), Expect:2e-156, 
+Method:Compositional matrix adjust., 
+Identities:211/229(92%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTAT  AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATTIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIY WVLGATASG FLYSIIISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYFWVLGATASGFFLYSIIISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Agelaius tricolor]
+Sequence ID: XP_071290334.1 Length: 229
+Range 1: 1 to 229
+
+Score:443 bits(1139), Expect:4e-156, 
+Method:Compositional matrix adjust., 
+Identities:211/229(92%), Positives:219/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEF+TF VEK+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQTTEICASSYTTEFETFFVEKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYS+IISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSVIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWD  SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDAVSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Parus major]
+Sequence ID: XP_033372069.1 Length: 229
+Range 1: 1 to 229
+
+Score:443 bits(1139), Expect:4e-156, 
+Method:Compositional matrix adjust., 
+Identities:210/229(92%), Positives:220/229(96%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPG+NNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRFTEICASSYTTEFKTFFVEEVIQCHVTPGRNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHI+V+CNKE+EKPFPSW+G SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHISVDCNKEREKPFPSWNGGSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Pseudopodoces humilis]
+Sequence ID: XP_005519930.1 Length: 229
+Range 1: 1 to 229
+
+Score:443 bits(1139), Expect:4e-156, 
+Method:Compositional matrix adjust., 
+Identities:210/229(92%), Positives:219/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHI+V+CNKE+EKPFPSW+G SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHISVDCNKEREKPFPSWNGGSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Poecile montanus]
+Sequence ID: KAO2546712.1 Length: 229
+Range 1: 1 to 229
+
+Score:443 bits(1139), Expect:4e-156, 
+Method:Compositional matrix adjust., 
+Identities:210/229(92%), Positives:218/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHI+V+CNKE+EKPFPSWDG S NSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHISVDCNKEREKPFPSWDGGSTNSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Agelaius phoeniceus]
+Sequence ID: XP_054492702.2 Length: 229
+Range 1: 1 to 229
+
+Score:442 bits(1138), Expect:7e-156, 
+Method:Compositional matrix adjust., 
+Identities:211/229(92%), Positives:219/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEF+TF V+K+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQTTEICASSYTTEFETFFVKKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYS+IISAVL GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSVIISAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWD  SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDAVSANSFQLKK  229
+
+
+
+
+>unnamed protein product [Phylloscopus trochilus]
+Sequence ID: CAR9185088.1 Length: 229
+Range 1: 1 to 229
+
+Score:442 bits(1137), Expect:8e-156, 
+Method:Compositional matrix adjust., 
+Identities:210/229(92%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTAT  AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATTIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIY WVLGATASG FLYSIIISA+L GK+IKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYFWVLGATASGFFLYSIIISAILVGKSIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Geothlypis trichas]
+Sequence ID: KAL9848360.1 Length: 229
+Range 1: 1 to 229
+
+Score:442 bits(1137), Expect:8e-156, 
+Method:Compositional matrix adjust., 
+Identities:211/229(92%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF VEK+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRITEICASSYTMEFKTFFVEKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Poecile atricapillus]
+Sequence ID: XP_058695948.1 Length: 229
+Range 1: 1 to 229
+
+Score:442 bits(1136), Expect:1e-155, 
+Method:Compositional matrix adjust., 
+Identities:209/229(91%), Positives:218/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHI+V+CNKE+EKPFPSWDG S NSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHISVDCNKEREKPFPSWDGASTNSFQLKK  229
+
+
+
+
+>unnamed protein product [Coccothraustes coccothraustes]
+Sequence ID: CAN8218981.1 Length: 229
+>unnamed protein product [Coccothraustes coccothraustes]
+Sequence ID: CAN8218990.1 Length: 229 
+Range 1: 1 to 229
+
+Score:442 bits(1136), Expect:1e-155, 
+Method:Compositional matrix adjust., 
+Identities:211/229(92%), Positives:218/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKTF VEKVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRITEICASSYTTEFKTFFVEKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKL+KKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLDKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Cyanistes caeruleus]
+Sequence ID: XP_023787301.1 Length: 229
+Range 1: 1 to 229
+
+Score:441 bits(1135), Expect:2e-155, 
+Method:Compositional matrix adjust., 
+Identities:210/229(92%), Positives:219/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAVAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHI+V+CNKE+EKPFPSW+G SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHISVDCNKEREKPFPSWNGGSANSFPLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Melozone crissalis]
+Sequence ID: XP_054134405.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 [Ammospiza caudacuta]
+Sequence ID: XP_058665876.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 [Ammospiza nelsoni]
+Sequence ID: XP_059332323.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 [Ammospiza maritima maritima]
+Sequence ID: KAM3667441.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 [Passerculus sandwichensis]
+Sequence ID: KAM7017290.1 Length: 229 
+Range 1: 1 to 229
+
+Score:441 bits(1134), Expect:2e-155, 
+Method:Compositional matrix adjust., 
+Identities:210/229(92%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAQEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF VEK+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTMEFKTFFVEKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Molothrus aeneus]
+Sequence ID: XP_066409979.1 Length: 229
+Range 1: 1 to 229
+
+Score:441 bits(1134), Expect:3e-155, 
+Method:Compositional matrix adjust., 
+Identities:210/229(92%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILV VGFLCTATATAEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVIVGFLCTATATAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKT  VEK+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTTEFKTVFVEKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYS+IISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSVIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 isoform X1 [Geospiza fortis]
+Sequence ID: XP_005415965.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 [Camarhynchus parvulus]
+Sequence ID: XP_030808437.1 Length: 229 
+Range 1: 1 to 229
+
+Score:440 bits(1131), Expect:7e-155, 
+Method:Compositional matrix adjust., 
+Identities:210/229(92%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTA A AEVMEVTQPA+VLANRQGVASLVCK+KNIGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTAAAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAQEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF VEKVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRITEICASSYTMEFKTFFVEKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Sturnus vulgaris]
+Sequence ID: XP_014735824.1 Length: 226
+>cytotoxic T-lymphocyte protein 4 [Sturnus vulgaris]
+Sequence ID: XP_088024025.1 Length: 226 
+Range 1: 1 to 226
+
+Score:438 bits(1127), Expect:2e-154, 
+Method:Compositional matrix adjust., 
+Identities:207/226(92%), Positives:215/226(95%), Gaps:0/226(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFH  226
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+E PFPSW GES+NSF 
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKERENPFPSWSGESSNSFQ  226
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Molothrus ater]
+Sequence ID: XP_036242933.1 Length: 229
+Range 1: 1 to 229
+
+Score:438 bits(1127), Expect:3e-154, 
+Method:Compositional matrix adjust., 
+Identities:209/229(91%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILV VGFLCTATATAEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVIVGFLCTATATAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKT  VEK+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTTEFKTVFVEKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYS+IISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSVIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG  ANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVPANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Anomalospiza imberbis]
+Sequence ID: XP_068052208.1 Length: 229
+Range 1: 1 to 229
+
+Score:438 bits(1126), Expect:4e-154, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:218/229(95%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCT+TA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTSTAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTE KTF V+KVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTTELKTFFVKKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPD+AIYLWVLGATASG FLYSIIISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDSAIYLWVLGATASGFFLYSIIISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+EKPFPSWDGES NSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEREKPFPSWDGESNNSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Zonotrichia leucophrys gambelii]
+Sequence ID: XP_064574915.1 Length: 229
+Range 1: 1 to 229
+
+Score:437 bits(1125), Expect:6e-154, 
+Method:Compositional matrix adjust., 
+Identities:208/229(91%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTV FLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTVSFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAQEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF V+K+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTMEFKTFFVKKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>unnamed protein product [Spinus spinus]
+Sequence ID: CAM5978310.1 Length: 229
+>unnamed protein product [Spinus spinus]
+Sequence ID: CAM5979697.1 Length: 229 
+Range 1: 1 to 229
+
+Score:437 bits(1125), Expect:6e-154, 
+Method:Compositional matrix adjust., 
+Identities:208/229(91%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD   EICASSYTTEFKTF+VEKVIQCHV PGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQTIEICASSYTTEFKTFIVEKVIQCHVAPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY M+KGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMSKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKL+KKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLDKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Zonotrichia albicollis]
+Sequence ID: XP_005484199.1 Length: 229
+Range 1: 1 to 229
+
+Score:437 bits(1125), Expect:6e-154, 
+Method:Compositional matrix adjust., 
+Identities:208/229(91%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTV FLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTVSFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAQEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF VEK+I+CHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTMEFKTFFVEKIIECHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Melospiza melodia melodia]
+Sequence ID: XP_063017459.1 Length: 229
+>hypothetical protein EK904_002507 [Melospiza melodia maxima]
+Sequence ID: KAF2987466.1 Length: 229 
+Range 1: 1 to 229
+
+Score:437 bits(1123), Expect:1e-153, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAQEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICAS+YT EFKT  VEK+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASTYTMEFKTLFVEKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCN+E EKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNQEGEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>unnamed protein product [Loxia curvirostra]
+Sequence ID: CAS0137937.1 Length: 229
+>unnamed protein product [Loxia curvirostra]
+Sequence ID: CAS0149153.1 Length: 229 
+Range 1: 1 to 229
+
+Score:436 bits(1122), Expect:2e-153, 
+Method:Compositional matrix adjust., 
+Identities:209/229(91%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD   EICASSYTTE KTF VEKVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRTIEICASSYTTELKTFFVEKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKL+KKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLDKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>hypothetical protein PW161_011546 [Poephila acuticauda hecki]
+Sequence ID: KAN7820786.1 Length: 229
+Range 1: 1 to 229
+
+Score:436 bits(1122), Expect:2e-153, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKTF V+KV+QCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQVTEICASSYTTEFKTFFVKKVVQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPD AIYLWVLGATASG FLYSIIISAVL GK IKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDPAIYLWVLGATASGFFLYSIIISAVLVGKVIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITV+CNKE+EKPFPSWDGES NSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVDCNKEREKPFPSWDGESDNSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Fringilla coelebs]
+Sequence ID: XP_084065158.1 Length: 229
+>unnamed protein product [Fringilla coelebs]
+Sequence ID: CAM5984601.1 Length: 229 
+Range 1: 1 to 229
+
+Score:436 bits(1122), Expect:2e-153, 
+Method:Compositional matrix adjust., 
+Identities:208/229(91%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKE+RVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEMRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF VEKVI+CHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRTTEICASSYTMEFKTFFVEKVIECHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKL+KKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLDKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Haemorhous mexicanus]
+Sequence ID: XP_059709236.1 Length: 229
+Range 1: 1 to 229
+
+Score:436 bits(1120), Expect:3e-153, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLK+T
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKET  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD   EICASSYTTEFKTF VEK+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRTIEICASSYTTEFKTFFVEKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+             TGVYVKMPSEKL+KKVIPFHITVNCNKE EKPFP+WDG SA+SF LKK
+Sbjct  181  ATGVYVKMPSEKLDKKVIPFHITVNCNKEGEKPFPNWDGVSASSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Lonchura striata]
+Sequence ID: XP_031361179.2 Length: 229
+Range 1: 1 to 229
+
+Score:436 bits(1120), Expect:3e-153, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKTF V+KVIQCHVTPGQNNVTLTLAGLQA+DTG Y+CK+ERMYP
+Sbjct  61   GDQVTEICASSYTTEFKTFFVKKVIQCHVTPGQNNVTLTLAGLQADDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPD AIYLWVLGATASG FLYSIIISAVL GK IKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDPAIYLWVLGATASGFFLYSIIISAVLVGKVIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITV+CNKE+EKPFPSWDGES NSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVDCNKEREKPFPSWDGESDNSFQLKK  229
+
+
+
+
+>unnamed protein product [Chloris chloris]
+Sequence ID: CAN8885920.1 Length: 229
+Range 1: 1 to 229
+
+Score:435 bits(1119), Expect:4e-153, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA++LANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAILLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD   EICASSYTTEFKTF VEKVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRTIEICASSYTTEFKTFFVEKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYV DPEPCPDTAIYLWVLGATASG FLYS+IISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVFDPEPCPDTAIYLWVLGATASGFFLYSVIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKL+KKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLDKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4-like [Vidua macroura]
+Sequence ID: XP_053838892.1 Length: 229
+Range 1: 1 to 229
+
+Score:435 bits(1118), Expect:6e-153, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQ 
+Sbjct  1    MLSILVTMGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQI  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKTF V+KVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTTEFKTFFVKKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYV+DPEPCPD AIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVLDPEPCPDPAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVN NKE+EKPFPSWDGES NSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNYNKEREKPFPSWDGESNNSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 isoform X1 [Pithys albifrons albifrons]
+Sequence ID: XP_071418306.1 Length: 231
+Range 1: 3 to 231
+
+Score:435 bits(1118), Expect:7e-153, 
+Method:Compositional matrix adjust., 
+Identities:205/229(90%), Positives:217/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA+AEVMEVTQPAMVLANRQGVASLVCK+K+IGNAKEIRVTLL+Q 
+Sbjct  3    MLSILVTVGFLCTATASAEVMEVTQPAMVLANRQGVASLVCKYKHIGNAKEIRVTLLRQK  62
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICAS+YTTEFKTF VE+VIQCHV+PGQNNVTLTLAGLQ NDTG Y+CK+ERMYP
+Sbjct  63   GDQFTEICASTYTTEFKTFSVEEVIQCHVSPGQNNVTLTLAGLQVNDTGLYICKMERMYP  122
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTH+YVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  123  PPYFMNKGNGTHIYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  182
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKL+KKVIPFHIT NCNKE EKPFPSWDGESANS  LKK
+Sbjct  183  TTGVYVKMPSEKLQKKVIPFHITGNCNKEGEKPFPSWDGESANSIQLKK  231
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Malurus melanocephalus]
+Sequence ID: XP_057228871.1 Length: 229
+Range 1: 1 to 229
+
+Score:435 bits(1118), Expect:8e-153, 
+Method:Compositional matrix adjust., 
+Identities:205/229(90%), Positives:215/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTAT   EVMEVTQPAMVLANRQGVA LVC +KNIGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATVIGEVMEVTQPAMVLANRQGVARLVCXYKNIGNAEEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF V++VIQCHV+PGQNNVTLTL GLQ NDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVKEVIQCHVSPGQNNVTLTLTGLQVNDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY M+KGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMHKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+EKPFPSWDGESANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEREKPFPSWDGESANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Melospiza georgiana]
+Sequence ID: XP_057884308.1 Length: 229
+Range 1: 1 to 229
+
+Score:434 bits(1117), Expect:8e-153, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:215/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAQEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICAS+YT EFKT  VEK+IQCHVTPGQNNVTLTLAGLQA+DTG Y+CKIERMYP
+Sbjct  61   GDQITEICASTYTMEFKTLFVEKIIQCHVTPGQNNVTLTLAGLQASDTGLYICKIERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY  NKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFTNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSANSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Acridotheres tristis]
+Sequence ID: KAM7049614.1 Length: 226
+Range 1: 1 to 226
+
+Score:434 bits(1117), Expect:9e-153, 
+Method:Compositional matrix adjust., 
+Identities:205/226(91%), Positives:214/226(94%), Gaps:0/226(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQC VTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCRVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSI+ISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSILISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFH  226
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+E PFPSW GES+NSF 
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKERENPFPSWSGESSNSFQ  226
+
+
+
+
+>unnamed protein product [Fringilla coelebs]
+Sequence ID: CAM5967871.1 Length: 229
+Range 1: 1 to 229
+
+Score:434 bits(1116), Expect:1e-152, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKE+RVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEMRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF VEKVI+CHV PGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRTTEICASSYTMEFKTFFVEKVIECHVIPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKL+KKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLDKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 isoform X1 [Myiozetetes cayanensis]
+Sequence ID: XP_050196067.1 Length: 229
+Range 1: 1 to 229
+
+Score:434 bits(1116), Expect:1e-152, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSIL+TVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+K+IGNAKEIRVTLLKQT
+Sbjct  1    MLSILITVGFLCTATAGAEVMEVTQPAMVLANRQGVASLVCKYKHIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICAS+YTTEFK F VE+VIQC V+PGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASTYTTEFKMFSVEEVIQCRVSPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGT LYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVL GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTQLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCN+E EKPFPSWDG+SANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNREGEKPFPSWDGKSANSLQLKK  229
+
+
+
+
+>unnamed protein product [Chloris chloris]
+Sequence ID: CAN8882091.1 Length: 229
+Range 1: 1 to 229
+
+Score:434 bits(1115), Expect:2e-152, 
+Method:Compositional matrix adjust., 
+Identities:207/229(90%), Positives:215/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA++LANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAILLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD   EICASSYTTEFKTF VEKVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRTIEICASSYTTEFKTFFVEKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MN GNGTHLYV DPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNTGNGTHLYVFDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKL+KKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLDKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Taeniopygia guttata]
+Sequence ID: XP_030133490.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 isoform 1-T1 [Taeniopygia guttata]
+Sequence ID: KAN4029883.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 isoform 1-T2 [Taeniopygia guttata]
+Sequence ID: KAN4029884.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 isoform 1-T1 [Taeniopygia guttata]
+Sequence ID: KAN6756704.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 isoform 1-T2 [Taeniopygia guttata]
+Sequence ID: KAN6756705.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 isoform 1-T3 [Taeniopygia guttata]
+Sequence ID: KAN6756706.1 Length: 229 
+Range 1: 1 to 229
+
+Score:434 bits(1115), Expect:2e-152, 
+Method:Compositional matrix adjust., 
+Identities:205/229(90%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKTF V+KV+QCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQVTEICASSYTTEFKTFFVKKVVQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPD AIYLWVLGATASG FLYSII SA+L GK IKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDPAIYLWVLGATASGFFLYSIITSAILVGKVIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITV+CNKE+EKPFPSWDGES NSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVDCNKEREKPFPSWDGESDNSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4-like [Vidua chalybeata]
+Sequence ID: XP_053804204.1 Length: 229
+Range 1: 1 to 229
+
+Score:433 bits(1114), Expect:2e-152, 
+Method:Compositional matrix adjust., 
+Identities:206/229(90%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQ 
+Sbjct  1    MLSILVTMGFLCTATAIAEVMEVTQPAVVLANRQGVASLVCKYKNIGNAKEIRVTLLKQI  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKTF V+KVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTTEFKTFFVKKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYV+DPEPCPD AIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVLDPEPCPDPAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVN NKE+EKPFPSWDG+S NSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNYNKEREKPFPSWDGDSNNSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Serinus canaria]
+Sequence ID: XP_018767151.2 Length: 229
+Range 1: 1 to 229
+
+Score:432 bits(1112), Expect:5e-152, 
+Method:Compositional matrix adjust., 
+Identities:206/229(90%), Positives:215/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLC ATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCRATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD   EICASSYTTEFKTF VEKVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQTIEICASSYTTEFKTFFVEKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSE+L+KKVIPFHITVNCNKE EKPFP+WDG S +SF LKK
+Sbjct  181  TTGVYVKMPSEELDKKVIPFHITVNCNKEGEKPFPTWDGVSTSSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 isoform X1 [Empidonax traillii]
+Sequence ID: XP_027735993.1 Length: 229
+Range 1: 1 to 229
+
+Score:432 bits(1112), Expect:6e-152, 
+Method:Compositional matrix adjust., 
+Identities:206/229(90%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA+AEVMEVTQPAMVLANRQGVASLVCK+K+IGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATASAEVMEVTQPAMVLANRQGVASLVCKYKHIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+             DGFTEICAS+YTTEFKTF VE+VIQC V+PG+NNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   SDGFTEICASTYTTEFKTFSVEEVIQCRVSPGRNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGT LYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVL GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTQLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCN E EKPFPSWDG+SANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNTEGEKPFPSWDGKSANSLQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Hirundo rustica]
+Sequence ID: XP_039925926.1 Length: 223
+Range 1: 1 to 223
+
+Score:432 bits(1110), Expect:1e-151, 
+Method:Compositional matrix adjust., 
+Identities:205/223(92%), Positives:213/223(95%), Gaps:0/223(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCT TA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTTTAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICASSYTTEFKTF VE+VI+CHVTPGQNNVTLTLAGLQA+DTG Y+CK+ERMYP
+Sbjct  61   GDGFTEICASSYTTEFKTFSVEEVIECHVTPGQNNVTLTLAGLQADDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESAN  223
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKP PSWDG+  N
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPLPSWDGKCPN  223
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 isoform X1 [Onychostruthus taczanowskii]
+Sequence ID: XP_041259332.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 isoform X1 [Pyrgilauda ruficollis]
+Sequence ID: XP_041329215.1 Length: 229 
+Range 1: 1 to 229
+
+Score:431 bits(1109), Expect:1e-151, 
+Method:Compositional matrix adjust., 
+Identities:206/229(90%), Positives:215/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSIL+TVGFLCTATA AEVMEVTQPA+VLANR GVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILITVGFLCTATAIAEVMEVTQPAIVLANRHGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD   EICASSYTTEFKTF V++VIQC VTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQSMEICASSYTTEFKTFFVKEVIQCRVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>hypothetical protein Nmel_009877 [Mimus melanotis]
+Sequence ID: KAL2302448.1 Length: 229
+Range 1: 1 to 229
+
+Score:431 bits(1109), Expect:2e-151, 
+Method:Compositional matrix adjust., 
+Identities:204/229(89%), Positives:214/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQG+ASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGIASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPG NNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCHVTPGPNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGAT SG FLYSIIISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATTSGFFLYSIIISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHI+ NCNKE+E  FPSW G+SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHISANCNKERENQFPSWGGDSANSFQLKK  229
+
+
+
+
+>hypothetical protein DV515_00008332 [Chloebia gouldiae]
+Sequence ID: RLW01046.1 Length: 229
+Range 1: 1 to 229
+
+Score:431 bits(1107), Expect:3e-151, 
+Method:Compositional matrix adjust., 
+Identities:203/229(89%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+             D  TE+CASSYTT+FKT +++KVIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   VDQITEVCASSYTTDFKTLIMKKVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPD AIYLWVLGATASG  LYSIIISAVL GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDPAIYLWVLGATASGFLLYSIIISAVLVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSE+LEKKVIPFHITVNCNKE+EKPFPSWDGES NSF LKK
+Sbjct  181  TTGVYVKMPSEQLEKKVIPFHITVNCNKEREKPFPSWDGESDNSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 isoform X1 [Chiroxiphia lanceolata]
+Sequence ID: XP_032548899.1 Length: 229
+Range 1: 1 to 229
+
+Score:430 bits(1105), Expect:8e-151, 
+Method:Compositional matrix adjust., 
+Identities:204/229(89%), Positives:215/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA+AEVMEVTQPAMVLANRQGVASL+CK+K+IGNAKEIR TLLKQT
+Sbjct  1    MLSILVTMGFLCTATASAEVMEVTQPAMVLANRQGVASLMCKYKHIGNAKEIRATLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICAS+YT+EF+TF VE VIQC V+PG+NNVTLTL GLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASTYTSEFQTFRVEAVIQCRVSPGRNNVTLTLVGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MN GNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVL GKAIKRRRCL
+Sbjct  121  PPYFMNMGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCNKE EKPFPSWDGESANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNKEGEKPFPSWDGESANSLKLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Motacilla alba alba]
+Sequence ID: XP_037998577.1 Length: 223
+Range 1: 1 to 223
+
+Score:429 bits(1103), Expect:9e-151, 
+Method:Compositional matrix adjust., 
+Identities:205/223(92%), Positives:211/223(94%), Gaps:0/223(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MN GNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNTGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESAN  223
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SAN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSAN  223
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 isoform X1 [Pipra filicauda]
+Sequence ID: XP_027587215.1 Length: 229
+Range 1: 1 to 229
+
+Score:429 bits(1104), Expect:1e-150, 
+Method:Compositional matrix adjust., 
+Identities:205/229(90%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA+AEVMEVTQPAMVLANRQGVASLVCK+K+IGNAKEIRVTLLK+T
+Sbjct  1    MLSILVTMGFLCTATASAEVMEVTQPAMVLANRQGVASLVCKYKHIGNAKEIRVTLLKRT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICAS+YT+EF+TF VE VIQC V+PG+NNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASTYTSEFQTFRVEAVIQCRVSPGRNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MN GNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVL GKAIKRRRCL
+Sbjct  121  PPYFMNVGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCNKE EKPFPSWDGE ANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNKEGEKPFPSWDGEPANSLKLKK  229
+
+
+
+
+>Cytotoxic T-lymphocyte protein 4 [Lonchura striata]
+Sequence ID: OWK55360.1 Length: 314
+Range 1: 1 to 226
+
+Score:432 bits(1112), Expect:1e-150, 
+Method:Compositional matrix adjust., 
+Identities:204/226(90%), Positives:215/226(95%), Gaps:0/226(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKTF V+KVIQCHVTPGQNNVTLTLAGLQA+DTG Y+CK+ERMYP
+Sbjct  61   GDQVTEICASSYTTEFKTFFVKKVIQCHVTPGQNNVTLTLAGLQADDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPD AIYLWVLGATASG FLYSIIISA+L GK IKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDPAIYLWVLGATASGFFLYSIIISAILVGKVIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFH  226
+            TTGVYVKMPSEKLEKKVIPFHITV+CNKE+EKPFPSWDGES NSFH
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVDCNKEREKPFPSWDGESDNSFH  226
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Passer montanus]
+Sequence ID: XP_039589402.1 Length: 229
+>cytotoxic T-lymphocyte protein 4 [Passer montanus]
+Sequence ID: XP_039589499.1 Length: 229 
+Range 1: 1 to 229
+
+Score:428 bits(1100), Expect:4e-150, 
+Method:Compositional matrix adjust., 
+Identities:204/229(89%), Positives:213/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSIL+TV FLCTATA AEVMEVTQPA+VLANR GVASLVC +KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILITVSFLCTATAIAEVMEVTQPAIVLANRHGVASLVCNYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF V++VIQC VTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQSTEICASSYTMEFKTFFVKEVIQCRVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Pseudopipra pipra]
+Sequence ID: XP_064516730.1 Length: 229
+Range 1: 1 to 229
+
+Score:427 bits(1099), Expect:5e-150, 
+Method:Compositional matrix adjust., 
+Identities:203/229(89%), Positives:216/229(94%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA+AEVMEVTQPA+VLANRQGVASLVCK+K+IGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTATASAEVMEVTQPAIVLANRQGVASLVCKYKHIGNAQEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICAS+YT++F+TF VE VIQC V+PG+NNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASTYTSQFQTFRVEAVIQCRVSPGRNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY  N GNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVL GKAIKRRRCL
+Sbjct  121  PPYFTNMGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCNKE EKPFPSWDGESANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNKEGEKPFPSWDGESANSLKLKK  229
+
+
+
+
+>unnamed protein product [Sitta europaea]
+Sequence ID: CAM5966203.1 Length: 229
+>unnamed protein product [Sitta europaea]
+Sequence ID: CAM5966485.1 Length: 229 
+Range 1: 1 to 229
+
+Score:427 bits(1099), Expect:6e-150, 
+Method:Compositional matrix adjust., 
+Identities:203/229(89%), Positives:212/229(92%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLS+LV VGFLCTATA AEVMEVTQPAMVLANR+GVASLVCK+KNIGNA EIRVTLLKQT
+Sbjct  1    MLSLLVIVGFLCTATAIAEVMEVTQPAMVLANRKGVASLVCKYKNIGNATEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICA SYT EFKTF V++ IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQCTEICALSYTMEFKTFFVKEAIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GK IKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKVIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE+E PFPSWDGESA SF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKERENPFPSWDGESAGSFQLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Corapipo altera]
+Sequence ID: XP_027492577.1 Length: 229
+Range 1: 1 to 229
+
+Score:427 bits(1097), Expect:1e-149, 
+Method:Compositional matrix adjust., 
+Identities:203/229(89%), Positives:212/229(92%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            M SILVTVGFLCTATA+AEVMEVTQPAMVLANRQGVASL CK+K+IGNAKEIR TLLKQT
+Sbjct  1    MFSILVTVGFLCTATASAEVMEVTQPAMVLANRQGVASLTCKYKHIGNAKEIRATLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICAS+YT+EF+TF VE VIQC V+PG+NNVTLTL GLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASTYTSEFQTFRVEAVIQCRVSPGRNNVTLTLVGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MN GNGTHLYV DPEPCPDTAIYLWVLGATASG FLYSIIISAVL GKAIKRRRCL
+Sbjct  121  PPYFMNMGNGTHLYVTDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCNKE EKPFPSWDGESANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNKEGEKPFPSWDGESANSLKLKK  229
+
+
+
+
+>unnamed protein product [Pyrrhula pyrrhula]
+Sequence ID: CAR1415889.1 Length: 229
+>unnamed protein product [Pyrrhula pyrrhula]
+Sequence ID: CAR1415910.1 Length: 229 
+Range 1: 1 to 229
+
+Score:425 bits(1092), Expect:7e-149, 
+Method:Compositional matrix adjust., 
+Identities:204/229(89%), Positives:213/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFL TATA AEVMEVTQPA++LANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLYTATAIAEVMEVTQPAILLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            G    EICASSYT EFKTF VEKVIQCHV PGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GGRTIEICASSYTMEFKTFFVEKVIQCHVIPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY M+KGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMSKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKL+KKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLDKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>PREDICTED: cytotoxic T-lymphocyte protein 4 isoform X1 [Lepidothrix coronata]
+Sequence ID: XP_017691578.1 Length: 229
+Range 1: 1 to 229
+
+Score:425 bits(1092), Expect:7e-149, 
+Method:Compositional matrix adjust., 
+Identities:201/229(88%), Positives:215/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA+AEVMEVTQPAMVLANRQGVASLVC +K+IGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTATASAEVMEVTQPAMVLANRQGVASLVCTYKHIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICA++YT+E KTF VE V+QCH++PG+NNVTLTLAGLQA+DTG YVCK+ERMYP
+Sbjct  61   GDGFTEICAATYTSELKTFRVEAVMQCHISPGRNNVTLTLAGLQASDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY  N GNGTHLYVIDPEPCPDTAI+LWVLGATASG FLYSIIISAVL GKAIKRRRCL
+Sbjct  121  PPYFTNMGNGTHLYVIDPEPCPDTAIHLWVLGATASGFFLYSIIISAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCNKE EKPFPSWDGESANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNKEGEKPFPSWDGESANSLKLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Passer domesticus]
+Sequence ID: XP_064290307.1 Length: 229
+Range 1: 1 to 229
+
+Score:424 bits(1091), Expect:8e-149, 
+Method:Compositional matrix adjust., 
+Identities:202/229(88%), Positives:212/229(92%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSIL+TV FLCTATA AEVMEVTQPA+VLANR GVASLVC +KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILITVSFLCTATAIAEVMEVTQPAIVLANRHGVASLVCNYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYT EFKTF V+++IQC VTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQSTEICASSYTMEFKTFFVKEIIQCRVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKG GTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGKGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVNCNKE EKPFPSWDG SA+SF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEGEKPFPSWDGVSASSFQLKK  229
+
+
+
+
+>hypothetical protein PW161_011546 [Poephila acuticauda hecki]
+Sequence ID: KAN7820785.1 Length: 222
+Range 1: 1 to 222
+
+Score:424 bits(1089), Expect:1e-148, 
+Method:Compositional matrix adjust., 
+Identities:200/222(90%), Positives:210/222(94%), Gaps:0/222(0%)
+
+Query  8    VGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQTGDGFTEI  67
+            +GFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQTGD  TEI
+Sbjct  1    MGFLCTATAIAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQTGDQVTEI  60
+
+Query  68   CASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYPPPYLMNK  127
+            CASSYTTEFKTF V+KV+QCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYPPPY MNK
+Sbjct  61   CASSYTTEFKTFFVKKVVQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYPPPYFMNK  120
+
+Query  128  GNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCLTTGVYVK  187
+            GNGTHLYVIDPEPCPD AIYLWVLGATASG FLYSIIISAVL GK IKRR+CLTTGVYVK
+Sbjct  121  GNGTHLYVIDPEPCPDPAIYLWVLGATASGFFLYSIIISAVLVGKVIKRRQCLTTGVYVK  180
+
+Query  188  MPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            MPSEKLEKKVIPFHITV+CNKE+EKPFPSWDGES NSF LKK
+Sbjct  181  MPSEKLEKKVIPFHITVDCNKEREKPFPSWDGESDNSFQLKK  222
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Manacus candei]
+Sequence ID: XP_051642861.1 Length: 229
+Range 1: 1 to 229
+
+Score:424 bits(1089), Expect:2e-148, 
+Method:Compositional matrix adjust., 
+Identities:201/229(88%), Positives:213/229(93%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA+AEVMEVTQPAMVLANRQGVASLVCK+K+IGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTATASAEVMEVTQPAMVLANRQGVASLVCKYKHIGNAQEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICAS+YT+EF+TF V+ VIQC V+PG+NNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASTYTSEFRTFRVQAVIQCRVSPGRNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY  N G GTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVL  K IKRRRCL
+Sbjct  121  PPYFTNMGKGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLVAKVIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCNKE EKPFPSWDGESANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNKEGEKPFPSWDGESANSLKLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 [Neopelma chrysocephalum]
+Sequence ID: XP_027534188.1 Length: 229
+Range 1: 1 to 229
+
+Score:422 bits(1086), Expect:4e-148, 
+Method:Compositional matrix adjust., 
+Identities:203/229(89%), Positives:211/229(92%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILV VGFLCTATA+AEVMEVTQPA VLANRQGVASLVCK+K+IGNAKEIRVTLLKQT
+Sbjct  1    MLSILVIVGFLCTATASAEVMEVTQPATVLANRQGVASLVCKYKHIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICAS+YT+E KTF VE VIQC V+PG+NNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASTYTSELKTFRVEAVIQCRVSPGRNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY  N GNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSII SAVL GKAIKRRRCL
+Sbjct  121  PPYFTNMGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIITSAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCNKE EKPFPSWDGE ANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNKEGEKPFPSWDGEFANSLQLKK  229
+
+
+
+
+>LOW QUALITY PROTEIN: cytotoxic T-lymphocyte protein 4 [Leptosomus discolor]
+Sequence ID: XP_009954345.2 Length: 229
+Range 1: 1 to 229
+
+Score:422 bits(1085), Expect:8e-148, 
+Method:Compositional matrix adjust., 
+Identities:200/229(87%), Positives:212/229(92%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA A+VMEVTQPAMVLANRQGVASLVCK+K+IGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAKVMEVTQPAMVLANRQGVASLVCKYKHIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICAS+YT EFKTF VE+VIQCHV+PG+NNVTLTL GLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASTYTMEFKTFSVEEVIQCHVSPGRNNVTLTLTGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY M KGNGTHLYVIDPEPCPD  IYLWVLGAT SG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMKKGNGTHLYVIDPEPCPDATIYLWVLGATTSGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHITVN N E+EKPFPSWD +SANSF LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVNXNTEREKPFPSWDVKSANSFKLKK  229
+
+
+
+
+>cytotoxic T-lymphocyte protein 4 isoform X1 [Manacus vitellinus]
+Sequence ID: XP_008929330.1 Length: 229
+Range 1: 1 to 229
+
+Score:419 bits(1078), Expect:9e-147, 
+Method:Compositional matrix adjust., 
+Identities:200/229(87%), Positives:212/229(92%), Gaps:0/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFL TATA+AEVMEVTQPAMVLANRQGVASLVCK+K+IGNA+EIRVTLLKQT
+Sbjct  1    MLSILVTMGFLYTATASAEVMEVTQPAMVLANRQGVASLVCKYKHIGNAQEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDG TEICAS+YT+EF+TF V+ VIQC V+PG+NNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGLTEICASTYTSEFRTFRVQAVIQCRVSPGRNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY  N G GTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVL  KAIKRRRCL
+Sbjct  121  PPYFTNMGKGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLVAKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCNKE EKPFPSWDGESANS  LKK
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITGNCNKEGEKPFPSWDGESANSLKLKK  229
+
+
+
+
+>CTLA4 protein [Lanius ludovicianus]
+Sequence ID: NWT88103.1 Length: 205
+Range 1: 1 to 205
+
+Score:417 bits(1073), Expect:2e-146, 
+Method:Compositional matrix adjust., 
+Identities:203/205(99%), Positives:203/205(99%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICASSYTTEFKTF V KVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP
+Sbjct  61   GDGFTEICASSYTTEFKTFFVGKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>PREDICTED: cytotoxic T-lymphocyte protein 4 isoform X1 [Acanthisitta chloris]
+Sequence ID: XP_009074674.1 Length: 227
+Range 1: 1 to 227
+
+Score:414 bits(1065), Expect:9e-145, 
+Method:Compositional matrix adjust., 
+Identities:197/229(86%), Positives:214/229(93%), Gaps:2/229(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLS+LVTV FLCTATAT  V+EVTQPAMVLANRQGVASLVCK+K+IGNAKEIRVTLLKQ 
+Sbjct  1    MLSVLVTVCFLCTATAT--VLEVTQPAMVLANRQGVASLVCKYKHIGNAKEIRVTLLKQM  58
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICAS+YTTEFK F VEKV+QCH++PG+NNVTLTLAGLQA+DTG YVCK+ERMYP
+Sbjct  59   GDSSTEICASTYTTEFKLFSVEKVLQCHISPGRNNVTLTLAGLQASDTGLYVCKMERMYP  118
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  119  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  178
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVNCNKEKEKPFPSWDGESANSFHLKK  229
+            TTGVYVKMPSEKLEKKVIPFHIT NCN+E+E+P+P+WDGESANS  LKK
+Sbjct  179  TTGVYVKMPSEKLEKKVIPFHITGNCNQERERPYPTWDGESANSCQLKK  227
+
+
+
+
+>Cytotoxic T-lymphocyte protein 4, partial [Corvus brachyrhynchos]
+Sequence ID: KFO59902.1 Length: 205
+>CTLA4 protein [Corvus moneduloides]
+Sequence ID: NXD53616.1 Length: 205 
+Range 1: 1 to 205
+
+Score:409 bits(1051), Expect:4e-143, 
+Method:Compositional matrix adjust., 
+Identities:197/205(96%), Positives:201/205(98%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICASSYTTEFKTF VE++IQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDGFTEICASSYTTEFKTFFVEEIIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Aphelocoma coerulescens]
+Sequence ID: NWY11254.1 Length: 205
+Range 1: 1 to 205
+
+Score:407 bits(1046), Expect:2e-142, 
+Method:Compositional matrix adjust., 
+Identities:197/205(96%), Positives:200/205(97%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDDFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Falcunculus frontatus]
+Sequence ID: NWW23722.1 Length: 205
+Range 1: 1 to 205
+
+Score:404 bits(1037), Expect:7e-141, 
+Method:Compositional matrix adjust., 
+Identities:195/205(95%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAM LANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMALANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Oriolus oriolus]
+Sequence ID: NXO14523.1 Length: 205
+Range 1: 1 to 205
+
+Score:403 bits(1036), Expect:1e-140, 
+Method:Compositional matrix adjust., 
+Identities:195/205(95%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQ NDTG YVCK+ERMYP
+Sbjct  61   GDRFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQVNDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Gymnorhina tibicen]
+Sequence ID: NXM39329.1 Length: 205
+Range 1: 1 to 205
+
+Score:403 bits(1035), Expect:1e-140, 
+Method:Compositional matrix adjust., 
+Identities:194/205(95%), Positives:199/205(97%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VI+CHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIRCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSII+SAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIVSAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Pteruthius melanotis]
+Sequence ID: NXY04718.1 Length: 205
+Range 1: 1 to 205
+
+Score:403 bits(1035), Expect:1e-140, 
+Method:Compositional matrix adjust., 
+Identities:195/205(95%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDRFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLG TASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGGTASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Chaetorhynchus papuensis]
+Sequence ID: NXD97925.1 Length: 205
+Range 1: 1 to 205
+
+Score:402 bits(1034), Expect:2e-140, 
+Method:Compositional matrix adjust., 
+Identities:194/205(95%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTAT  AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATTIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF+VEKVIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFIVEKVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Mohoua ochrocephala]
+Sequence ID: NXA59005.1 Length: 205
+Range 1: 1 to 205
+
+Score:402 bits(1033), Expect:2e-140, 
+Method:Compositional matrix adjust., 
+Identities:194/205(95%), Positives:199/205(97%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTA+YLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAMYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITV+
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVD  205
+
+
+
+
+>CTLA4 protein [Machaerirhynchus nigripectus]
+Sequence ID: NWV87724.1 Length: 205
+Range 1: 1 to 205
+
+Score:401 bits(1030), Expect:7e-140, 
+Method:Compositional matrix adjust., 
+Identities:193/205(94%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCT+TA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLK+T
+Sbjct  1    MLSILVTVGFLCTSTAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKKT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVEDVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+LAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Quiscalus mexicanus]
+Sequence ID: NXQ72067.1 Length: 205
+Range 1: 1 to 205
+
+Score:400 bits(1029), Expect:9e-140, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATATAEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATATAEVMEVTQPAIVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKTF VEK+IQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQITEICASSYTTEFKTFFVEKIIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Mystacornis crossleyi]
+Sequence ID: NXS21892.1 Length: 205
+Range 1: 1 to 205
+
+Score:400 bits(1029), Expect:9e-140, 
+Method:Compositional matrix adjust., 
+Identities:194/205(95%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASL+CK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLMCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD  TEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQSTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Cisticola juncidis]
+Sequence ID: NXO29715.1 Length: 205
+Range 1: 1 to 205
+
+Score:400 bits(1029), Expect:1e-139, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSIL+TVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILITVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSII+SAVL GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIVSAVLVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Daphoenositta chrysoptera]
+Sequence ID: NWV46628.1 Length: 205
+Range 1: 1 to 205
+
+Score:400 bits(1029), Expect:1e-139, 
+Method:Compositional matrix adjust., 
+Identities:193/205(94%), Positives:197/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQ NDTG YVCK+ERMYP
+Sbjct  61   GDRFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQVNDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVL GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLIGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHIT+N
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITIN  205
+
+
+
+
+>CTLA4 protein [Erpornis zantholeuca]
+Sequence ID: NXS81198.1 Length: 205
+Range 1: 1 to 205
+
+Score:400 bits(1028), Expect:2e-139, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:197/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLS+LVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSVLVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQ NDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQVNDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MN GNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+LAGKAIKRRRCL
+Sbjct  121  PPYFMNTGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Hirundo rustica]
+Sequence ID: NXW68905.1 Length: 205
+Range 1: 1 to 205
+
+Score:400 bits(1027), Expect:2e-139, 
+Method:Compositional matrix adjust., 
+Identities:191/205(93%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCT TA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTTTAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GDGFTEICASSYTTEFKTF VE+VI+CHVTPGQNNVTLTLAGLQA+DTG Y+CK+ERMYP
+Sbjct  61   GDGFTEICASSYTTEFKTFSVEEVIECHVTPGQNNVTLTLAGLQADDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Hippolais icterina]
+Sequence ID: NXR51833.1 Length: 205
+Range 1: 1 to 205
+
+Score:400 bits(1027), Expect:2e-139, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:197/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Illadopsis cleaveri]
+Sequence ID: NXM55044.1 Length: 205
+Range 1: 1 to 205
+
+Score:400 bits(1027), Expect:2e-139, 
+Method:Compositional matrix adjust., 
+Identities:191/205(93%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANR+GVASLVCK++NIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRRGVASLVCKYRNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Struthidea cinerea]
+Sequence ID: NXB62849.1 Length: 205
+Range 1: 1 to 205
+
+Score:400 bits(1027), Expect:2e-139, 
+Method:Compositional matrix adjust., 
+Identities:193/205(94%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVA L+CK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVARLMCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDRFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Leiothrix lutea]
+Sequence ID: NXP33563.1 Length: 205
+Range 1: 1 to 205
+
+Score:399 bits(1025), Expect:4e-139, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:196/205(95%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK++NIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYRNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGA ASG FLYSIIISAVL GKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGAAASGFFLYSIIISAVLVGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Polioptila caerulea]
+Sequence ID: NWS31023.1 Length: 205
+Range 1: 1 to 205
+
+Score:399 bits(1025), Expect:4e-139, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:196/205(95%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GK IKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKVIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Orthonyx spaldingii]
+Sequence ID: NXC06161.1 Length: 205
+Range 1: 1 to 205
+
+Score:399 bits(1025), Expect:5e-139, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:197/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VEKVIQC VTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDRFTEICASSYTTEFKTFFVEKVIQCRVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Leucopsar rothschildi]
+Sequence ID: NXB50868.1 Length: 205
+Range 1: 1 to 205
+
+Score:399 bits(1025), Expect:5e-139, 
+Method:Compositional matrix adjust., 
+Identities:191/205(93%), Positives:197/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Aleadryas rufinucha]
+Sequence ID: NXC63662.1 Length: 205
+Range 1: 1 to 205
+
+Score:399 bits(1024), Expect:6e-139, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:196/205(95%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVG LCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGLLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQ NDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQVNDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHIT+N
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITIN  205
+
+
+
+
+>CTLA4 protein [Myiagra hebetior]
+Sequence ID: NXH27063.1 Length: 205
+Range 1: 1 to 205
+
+Score:399 bits(1024), Expect:6e-139, 
+Method:Compositional matrix adjust., 
+Identities:193/205(94%), Positives:196/205(95%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            ML ILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLLILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPD AIYLWVLGA ASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDIAIYLWVLGAAASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Ptilorrhoa leucosticta]
+Sequence ID: NXE34270.1 Length: 205
+Range 1: 1 to 205
+
+Score:399 bits(1024), Expect:7e-139, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVT+GFLCTATA AEVMEVTQPA+VLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTMGFLCTATAIAEVMEVTQPAVVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF VEKVIQC VTPGQNNVTLTLAGLQA+DTG Y+CK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVEKVIQCRVTPGQNNVTLTLAGLQASDTGLYICKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKAIKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Ifrita kowaldi]
+Sequence ID: NWW59096.1 Length: 205
+Range 1: 1 to 205
+
+Score:399 bits(1024), Expect:7e-139, 
+Method:Compositional matrix adjust., 
+Identities:192/205(94%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFK F VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDRFTEICASSYTTEFKPFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTA+YLWVLGATASG FLYSIIISA+LAGKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAMYLWVLGATASGFFLYSIIISAILAGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Pachycephala philippinensis]
+Sequence ID: NXI00707.1 Length: 205
+Range 1: 1 to 205
+
+Score:399 bits(1024), Expect:7e-139, 
+Method:Compositional matrix adjust., 
+Identities:191/205(93%), Positives:198/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYTTEFKTF V+KVI+CHVTPGQNNVTLTLAGLQ NDTG YVCK+ERMYP
+Sbjct  61   GDQFTEICASSYTTEFKTFFVKKVIRCHVTPGQNNVTLTLAGLQVNDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVLAGKA+KRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLAGKAVKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHIT+N
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITIN  205
+
+
+
+
+>CTLA4 protein [Catharus fuscescens]
+Sequence ID: NXQ51048.1 Length: 205
+Range 1: 1 to 205
+
+Score:398 bits(1023), Expect:7e-139, 
+Method:Compositional matrix adjust., 
+Identities:191/205(93%), Positives:197/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASLVCK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLVCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDRFTEICASSYTMEFKTFFVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYS+IISA+L GKAIKRR+CL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSVIISAILVGKAIKRRQCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHITVN
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+
+
+
+
+>CTLA4 protein [Platysteira castanea]
+Sequence ID: NWU21835.1 Length: 205
+Range 1: 1 to 205
+
+Score:398 bits(1023), Expect:8e-139, 
+Method:Compositional matrix adjust., 
+Identities:191/205(93%), Positives:197/205(96%), Gaps:0/205(0%)
+
+Query  1    MLSILVTVGFLCTATATAEVMEVTQPAMVLANRQGVASLVCKHKNIGNAKEIRVTLLKQT  60
+            MLSILVTVGFLCTATA AEVMEVTQPAMVLANRQGVASL+CK+KNIGNAKEIRVTLLKQT
+Sbjct  1    MLSILVTVGFLCTATAIAEVMEVTQPAMVLANRQGVASLMCKYKNIGNAKEIRVTLLKQT  60
+
+Query  61   GDGFTEICASSYTTEFKTFVVEKVIQCHVTPGQNNVTLTLAGLQANDTGYYVCKIERMYP  120
+            GD FTEICASSYT EFKTF+VE+VIQCHVTPGQNNVTLTLAGLQANDTG YVCK+ERMYP
+Sbjct  61   GDRFTEICASSYTMEFKTFLVEEVIQCHVTPGQNNVTLTLAGLQANDTGLYVCKMERMYP  120
+
+Query  121  PPYLMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGLFLYSIIISAVLAGKAIKRRRCL  180
+            PPY MNKGNGTHLYVIDPEPCPDTAIYLWVLGATASG FLYSIIISAVL GK IKRRRCL
+Sbjct  121  PPYFMNKGNGTHLYVIDPEPCPDTAIYLWVLGATASGFFLYSIIISAVLVGKVIKRRRCL  180
+
+Query  181  TTGVYVKMPSEKLEKKVIPFHITVN  205
+            TTGVYVKMPSEKLEKKVIPFHIT+N
+Sbjct  181  TTGVYVKMPSEKLEKKVIPFHITIN  205
+
+
+
+
+
+
+
+		
+
+
