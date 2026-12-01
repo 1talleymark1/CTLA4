@@ -8,13 +8,13 @@ Protein accession: CAN4644082.1
 
 Key Findings
 
-Sequence alignment: Multiple sequence alignment revealed conserved and variable regions across vertebrate CTLA4 proteins. Identified characteristic CTLA4 motifs, including MYPPPY, YVIDPE, and YKVM, and examined their conservation across species. CD28 sequences were included to evaluate the distinction between related receptor proteins.
+Sequence alignment: Multiple sequence alignment revealed conserved and variable regions across vertebrate CTLA4 proteins. Identified characteristic CTLA4 motifs, including MYPPPY, YVIDPE, and YKVM, and examined their conservation across species. CD28 sequences were included to evaluate the differences/similarities between the related receptor proteins and to rule it out as a possibility. 
 
 Phylogenetic analysis: The greenfinch candidate clustered with chicken CTLA4 with 100% bootstrap support, supporting their close sequence relationship.
 
 Evolutionary Divergence: Amphibian CTLA4 sequences exhibited greater sequence divergence and variation in several expected motifs compared with mammalian sequences.
 
-3D Protein Structure Prediction: 
+3D Protein Structure Prediction: Used two tools (Colab and Alphafold) to predict the structure of the candidate protein from its amino-acid sequence and compare to experimental structure of Human CTLA4. Experimental structure supports confidence rates in predicted structure of the protein. 
 
 
 
